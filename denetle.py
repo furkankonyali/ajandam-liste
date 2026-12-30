@@ -1,4 +1,4 @@
-"""kesfet.json denetimi: python3 denetle.py  (hata yoksa 'TAMAM' yazar, varsa 1 ile çıkar)"""
+"""kesfet.json denetimi: python3 denetle.py [--kaydet]  (hata yoksa 'TAMAM' yazar, varsa 1 ile çıkar)"""
 import json, re, sys, datetime as D
 h = []
 d = json.load(open('kesfet.json', encoding='utf-8'))
@@ -32,5 +32,17 @@ if n('film') < 1: h.append('film yok')
 if len(K) != 3 or any(not all(k.get(a) for a in ('ad', 'yazar', 'yayin', 'not', 'tur')) for k in K): h.append('3 kitap, alanları dolu olmalı')
 A = [(x.get('k'), x.get('ad')) for x in Y]
 if len(set(A)) != len(A): h.append('yinelenen kayıt var')
+# Son 8 haftada önerilen kitap ve haftanın etkinliği yinelenmesin
+try: ge = json.load(open('gecmis.json', encoding='utf-8'))
+except FileNotFoundError: ge = {}
+eski = [v for k, v in sorted(ge.items()) if k < str(d.get('hafta'))][-8:]
+for k in K:
+    if any(k.get('ad') in v['kitap'] for v in eski): h.append(f"kitap son 8 haftada önerildi: {k['ad']}")
+bir = next((x['ad'] for x in Y if x.get('one')), '')
+if any(bir == v['one'] for v in eski): h.append(f'haftanın etkinliği son 8 haftada önerildi: {bir}')
+gun(d.get('guncel'), 'guncel')
+if not h and '--kaydet' in sys.argv:
+    ge[d['hafta']] = {'one': bir, 'muze': [x['ad'] for x in Y if x['k'] == 'muze'], 'kutup': [x['ad'] for x in Y if x['k'] == 'kutup'], 'kitap': [k['ad'] for k in K]}
+    json.dump(ge, open('gecmis.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}")
 sys.exit(bool(h))
