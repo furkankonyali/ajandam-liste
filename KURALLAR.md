@@ -11,10 +11,13 @@
 - **kitaplar**: 3 kitap, son birkaç ayda Türkçe yayımlanmış. `tur` değerleri: "Eğitim ve psikoloji", "Çocuk ve gençlik", "Genel". Birincisi Haftanın Kitabı olur; türü haftadan haftaya değişsin. Son 8 haftadakiler yinelenmez. `not` bir iki kısa cümle.
 
 ## aile.json (ailece bakılacaklar)
-`hafta` ve `guncel` kesfet.json ile aynı. Üç liste vardır, her hafta güncellenir; hâlâ geçerli kayıtlar korunur.
+`hafta` ve `guncel` kesfet.json ile aynı. Dört liste vardır, her hafta güncellenir; hâlâ geçerli kayıtlar korunur.
 - **film**: Son altı haftada vizyona giren ve önümüzdeki üç ayda girecek animasyon ve aile filmleri (Box Office Türkiye takvimi; her ayın sayfasına bakılır). Tarihi değişen düzeltilir, takvimden kalkan çıkarılır. `yer` = tür. Korku ve yetişkin filmi alınmaz. Animasyon değilse `not`a "yaş işaretine bakın" yazılır.
 - **dizi**: Yeni başlayan ya da başlayacak aile dizileri, çocuk ve animasyon dizileri (TRT, tabii, Netflix, Disney+ vb.). `yer` = kanal ya da platform, biliniyorsa gün ve saat. `tarih` = başlangıç; süren dizide yazılmaz. Biten dizi çıkar.
 - **atolye**: İstanbul'daki çocuk ve aile atölyeleri, çocuk tiyatroları ve kütüphane çocuk etkinlikleri. Yaş, gün, saat yalnız kaynakta varsa `not`a yazılır; `son` = son gün. Sürekli program sayfaları `son` olmadan kalabilir. Hayvan gösterileri alınmaz.
+- **belediye**: İBB, Üsküdar, Ümraniye, Kadıköy, Ataşehir, Güngören, Fatih, Eyüpsultan ve Çekmeköy belediyelerinin etkinlikleri; en çok 25 kayıt. Önce çocuk ve aile etkinlikleri (çocuk tiyatrosu, çocuk operası, atölye, konser, şenlik); yetişkin tiyatrosu ve parti etkinliği alınmaz. Hafta başından sonraki dört hafta. Bir belediyeden en çok 8 kayıt. Günü geçenler çıkar.
+  Alanlar: `bel` (yukarıdaki adlardan biri, aynen), `tarih`, varsa `saat` ("20:00"), `ad`, `yer` (salon), `not`, `url`. Her hafta süren programda `tarih` yazılmaz. `ad` yinelenmez.
+  Bakılacak yerler: maximagazin/birgun gibi haberlerde "İBB ücretsiz konser" ve kultur.istanbul; uskudarkultursanat.com/etkinlikler; umraniye.bel.tr; hkckm.kadikoy.bel.tr/Etkinlik, ckm.kadikoy.bel.tr/Etkinlik, sureyyaoperasi.kadikoy.bel.tr/tr/programlar; atasehir.bel.tr/guncel/etkinlikler; fatih.bel.tr/tr/main/kultursanat; kultursanat.eyupsultan.bel.tr; cekmekoy.bel.tr/etkinlikler. Sayfası okunamayan ya da etkinliği bulunamayan belediye için kayıt uydurulmaz, boş geçilir.
 
 ## Yazım
 Türkçe, kısa, sade. Tırnak ve kesme işareti ’ biçiminde. Kaynaktan cümle kopyalanmaz, kendi cümlesiyle yazılır. Kaynakta görülmeyen bilgi (saat, ücret, yaş) yazılmaz. Bağlantılar https olmalı. Alan adları ve biçim `kesfet.json`'daki gibi kalır.

@@ -45,13 +45,18 @@ gun(d.get('guncel'), 'guncel')
 a = json.load(open('aile.json', encoding='utf-8'))
 if a.get('surum') != 1 or a.get('hafta') != d.get('hafta'): h.append('aile.json: surum 1, hafta kesfet.json ile aynı olmalı')
 gun(a.get('guncel'), 'aile guncel')
-for k in ('film', 'dizi', 'atolye'):
+BEL = ('İBB', 'Üsküdar', 'Ümraniye', 'Kadıköy', 'Ataşehir', 'Güngören', 'Fatih', 'Eyüpsultan', 'Çekmeköy')
+for k in ('film', 'dizi', 'atolye', 'belediye'):
     l = a.get(k, [])
     if not 1 <= len(l) <= 40: h.append(f'aile {k}: 1-40 kayıt olmalı')
     if len({x.get('ad') for x in l}) != len(l): h.append(f'aile {k}: yinelenen kayıt var')
     for x in l:
         if not x.get('ad') or not x.get('yer'): h.append(f'aile {k}: ad ya da yer eksik: {x}')
         if x.get('url') and not x['url'].startswith('https://'): h.append(f"aile: bağlantı https olmalı: {x['ad']}")
+        if k == 'belediye':
+            if x.get('bel') not in BEL: h.append(f"belediye adı hatalı: {x}")
+            if x.get('saat') and not re.match(r'^\d\d:\d\d$', x['saat']): h.append(f"saat SS:DD olmalı: {x['ad']}")
+            if x.get('tarih') and b and x['tarih'] < b.isoformat() and not x.get('son'): h.append(f"belediye: günü geçmiş: {x['ad']}")
         if any(len(str(v)) > 400 for q, v in x.items() if q != 'url'): h.append(f"aile: metin çok uzun: {x['ad']}")
         if k == 'film' or x.get('tarih'):
             t = gun(x.get('tarih'), x.get('ad'))
@@ -62,5 +67,5 @@ for k in ('film', 'dizi', 'atolye'):
 if not h and '--kaydet' in sys.argv:
     ge[d['hafta']] = {'one': bir, 'muze': [x['ad'] for x in Y if x['k'] == 'muze'], 'kutup': [x['ad'] for x in Y if x['k'] == 'kutup'], 'kitap': [k['ad'] for k in K]}
     json.dump(ge, open('gecmis.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}; aile: film {len(a['film'])}, dizi {len(a['dizi'])}, atölye {len(a['atolye'])}")
+print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}; aile: film {len(a['film'])}, dizi {len(a['dizi'])}, atölye {len(a['atolye'])}, belediye {len(a.get('belediye', []))}")
 sys.exit(bool(h))

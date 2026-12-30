@@ -194,5 +194,125 @@
    "not": "Bebek kütüphanesinde serbest oyun saati ve çocuk atölyeleri. Ücretsiz; bazıları randevulu.",
    "url": "https://ramikutuphanesi.gov.tr/tr/etkinlikler/tum-etkinlikler"
   }
+ ],
+ "belediye": [
+  {
+   "bel": "Kadıköy",
+   "tarih": "2027-01-02",
+   "ad": "Çocuklarla Masal Yazma ve Sahneleme Atölyesi",
+   "yer": "Halis Kurtça Çocuk Kültür Merkezi",
+   "url": "https://hkckm.kadikoy.bel.tr/Etkinlik"
+  },
+  {
+   "bel": "Kadıköy",
+   "tarih": "2027-01-03",
+   "ad": "Bremen Mızıkacıları Paris’te",
+   "yer": "Halis Kurtça Çocuk Kültür Merkezi",
+   "url": "https://hkckm.kadikoy.bel.tr/Etkinlik"
+  },
+  {
+   "bel": "Çekmeköy",
+   "tarih": "2027-01-03",
+   "saat": "20:00",
+   "ad": "Atilla Yelken Yeni Yıl Konseri",
+   "yer": "Turgut Özal Kültür Merkezi",
+   "url": "https://cekmekoy.bel.tr/etkinlikler"
+  },
+  {
+   "bel": "Kadıköy",
+   "tarih": "2027-01-04",
+   "ad": "Arkeolojik Kazı Atölyesi",
+   "yer": "Halis Kurtça Çocuk Kültür Merkezi",
+   "url": "https://hkckm.kadikoy.bel.tr/Etkinlik"
+  },
+  {
+   "bel": "İBB",
+   "tarih": "2027-01-05",
+   "saat": "20:00",
+   "ad": "Kış Rüzgârı, Türk Sanat Müziği Topluluğu",
+   "yer": "İBB Sancaktepe Eyüpsultan Kültür Merkezi",
+   "not": "Ücretsiz konser.",
+   "url": "https://maximagazin.com/kultur-sanat/ibb-orkestralari-ocakta-istanbulda-13-ucretsiz-konser-verecek/"
+  },
+  {
+   "bel": "İBB",
+   "tarih": "2027-01-06",
+   "saat": "20:00",
+   "ad": "Destanlaşan Marşlar, İBB Mehteranı",
+   "yer": "İBB Erdem Beyazıt Kültür Merkezi, Güngören",
+   "not": "Ücretsiz konser.",
+   "url": "https://maximagazin.com/kultur-sanat/ibb-orkestralari-ocakta-istanbulda-13-ucretsiz-konser-verecek/"
+  },
+  {
+   "bel": "Kadıköy",
+   "tarih": "2027-01-09",
+   "ad": "Uzay Atölyesi",
+   "yer": "Halis Kurtça Çocuk Kültür Merkezi",
+   "url": "https://hkckm.kadikoy.bel.tr/Etkinlik"
+  },
+  {
+   "bel": "Kadıköy",
+   "tarih": "2027-01-10",
+   "ad": "Küçük Kara Balık",
+   "yer": "Halis Kurtça Çocuk Kültür Merkezi",
+   "url": "https://hkckm.kadikoy.bel.tr/Etkinlik"
+  },
+  {
+   "bel": "Kadıköy",
+   "tarih": "2027-01-10",
+   "ad": "Kaplumbağa ile Tavşan",
+   "yer": "Caddebostan Kültür Merkezi",
+   "url": "https://ckm.kadikoy.bel.tr/Etkinlik"
+  },
+  {
+   "bel": "Çekmeköy",
+   "tarih": "2027-01-10",
+   "saat": "19:00",
+   "ad": "Çekmeköy Armoni Korosu Yeni Yıl Konseri",
+   "yer": "Turgut Özal Kültür Merkezi",
+   "not": "Arabesk ve halk müziği.",
+   "url": "https://cekmekoy.bel.tr/etkinlikler"
+  },
+  {
+   "bel": "İBB",
+   "tarih": "2027-01-14",
+   "saat": "20:00",
+   "ad": "Solistler Geçidi, Türk Halk Müziği Topluluğu",
+   "yer": "İBB Sancaktepe Eyüpsultan Kültür Merkezi",
+   "not": "Ücretsiz konser.",
+   "url": "https://www.birgun.net/haber/ibb-orkestralarindan-13-ucretsiz-konser-754491"
+  },
+  {
+   "bel": "Kadıköy",
+   "tarih": "2027-01-17",
+   "saat": "12:00",
+   "ad": "Kar Kraliçesi, çocuk operası",
+   "yer": "Süreyya Operası",
+   "not": "İkinci gösterim 14.30’da.",
+   "url": "https://sureyyaoperasi.kadikoy.bel.tr/tr/programlar"
+  },
+  {
+   "bel": "Kadıköy",
+   "tarih": "2027-01-24",
+   "saat": "16:00",
+   "ad": "Külkedisi, çocuk operası",
+   "yer": "Süreyya Operası",
+   "url": "https://sureyyaoperasi.kadikoy.bel.tr/tr/programlar"
+  },
+  {
+   "bel": "Ataşehir",
+   "tarih": "2027-01-30",
+   "ad": "Park, çocuk tiyatrosu",
+   "yer": "Ataşehir Belediyesi kültür merkezleri",
+   "not": "Salon ve saat belediyenin sayfasında.",
+   "url": "https://www.atasehir.bel.tr/guncel/etkinlikler"
+  },
+  {
+   "bel": "Eyüpsultan",
+   "ad": "Hafta sonu çocuk tiyatroları",
+   "yer": "Eyüpsultan ve Göktürk kültür sanat merkezleri",
+   "not": "Her hafta sonu bir çocuk oyunu. Oyun adı ve saat belediyenin programında.",
+   "url": "https://kultursanat.eyupsultan.bel.tr/tr/eyupkultursanat/eventcalendar"
+  }
  ]
 }
