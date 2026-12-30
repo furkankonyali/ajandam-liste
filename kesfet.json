@@ -1,0 +1,234 @@
+{
+ "surum": 1,
+ "hafta": "2026-12-28",
+ "yerler": [
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Kazım: Yarım Kalan",
+   "yer": "Yerli · Biyografi, dram, müzik",
+   "not": "Kazım Koyuncu’nun hayatı. Yönetmen: Özcan Alper."
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Cerrahpaşalılar",
+   "yer": "Yerli · Aksiyon, suç"
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Ormanın Kanunu",
+   "yer": "Yerli · Aksiyon"
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Kızıl Cin",
+   "yer": "Yerli · Korku"
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Patiler: Sevimli Kahramanlar",
+   "yer": "Yabancı · Animasyon"
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Şans Kapıyı Kırınca",
+   "yer": "Yabancı · Komedi"
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Mürekkep",
+   "yer": "Yabancı · Dram",
+   "not": "1969 Londra’sında basın dünyası. Yönetmen: Danny Boyle."
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Nazik Canavar",
+   "yer": "Yabancı · Dram, gerilim"
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Limitsiz",
+   "yer": "Yabancı · Aksiyon, gerilim"
+  },
+  {
+   "k": "film",
+   "tarih": "2027-01-01",
+   "ad": "Werwulf",
+   "yer": "Yabancı · Korku, gerilim",
+   "not": "13. yüzyıl İngiltere’sinde geçen kurt adam hikâyesi. Yönetmen: Robert Eggers."
+  },
+  {
+   "k": "muze",
+   "ad": "Aydos Müzesi",
+   "yer": "Aydos Kalesi, Sultanbeyli",
+   "not": "Eylül 2026’da açıldı. Kazılarda çıkan Bizans dönemi eserleri ve kalenin tarihini anlatan gösterimler var. Hafta içi 09.00–17.00, hafta sonu 09.00–19.00. Ücretsiz; pazartesi kapalı.",
+   "url": "https://www.hurriyet.com.tr/gundem/istanbulda-yeni-bir-muze-acildi-girisler-ucretsiz-43296001",
+   "one": 1
+  },
+  {
+   "k": "muze",
+   "ad": "İstanbul Oyuncak Müzesi",
+   "yer": "Göztepe, Kadıköy",
+   "not": "Oyuncaklar üzerinden çocukluk ve dünya tarihi. Pazartesi kapalı. Okul öncesi ve ilkokul için uygun."
+  },
+  {
+   "k": "kutup",
+   "ad": "Rami Kütüphanesi",
+   "yer": "Eyüpsultan",
+   "not": "Eski Rami Kışlası’nda bebek, çocuk ve ihtisas salonları, sergiler ve atölyeler. Ücretsiz; bebek salonu randevulu.",
+   "url": "https://ramikutuphanesi.gov.tr/tr/etkinlikler"
+  },
+  {
+   "k": "kutup",
+   "ad": "Atatürk Kitaplığı",
+   "yer": "Taksim, Beyoğlu",
+   "not": "İstanbul üzerine kitap, gazete, harita ve kartpostal koleksiyonları. Her gün 09.00–21.00."
+  },
+  {
+   "k": "muze",
+   "ad": "Panorama 1453 Tarih Müzesi",
+   "yer": "Topkapı, Zeytinburnu",
+   "not": "İstanbul’un fethini anlatan panoramik müze. 08.30–16.30; pazartesi kapalı.",
+   "url": "https://www.panoramikmuze.com/Home/Ziyaret"
+  },
+  {
+   "k": "kutup",
+   "ad": "Salt Araştırma",
+   "yer": "Salt Galata, Karaköy",
+   "not": "Sanat, mimarlık ve toplum tarihi üzerine açık arşiv ve kütüphane."
+  },
+  {
+   "k": "sergi",
+   "ad": "Urartu Kemerleri",
+   "yer": "Rezan Has Müzesi, Cibali",
+   "son": "2026-12-31"
+  },
+  {
+   "k": "sergi",
+   "ad": "Bir Yaka, İki Hikâye: Süleymaniye ve Zeyrek",
+   "yer": "Metrohan, Tünel",
+   "not": "İBB ve Alman Arkeoloji Enstitüsü. Ücretsiz.",
+   "son": "2027-01-03"
+  },
+  {
+   "k": "sergi",
+   "ad": "Işığın Yolculuğu: Sinema Sergisi",
+   "yer": "Zeytinburnu Kültür Sanat, Zeytinburnu",
+   "not": "Şerif Antepli ve Tatiana Kirillova. Ücretsiz.",
+   "son": "2027-01-17"
+  },
+  {
+   "k": "sergi",
+   "ad": "Cümle Fener Burada: Hane, Mahalle, Saray ve Şehir",
+   "yer": "ANAMED, İstiklal Caddesi",
+   "not": "Fener semtinin tarihi.",
+   "son": "2027-01-24"
+  },
+  {
+   "k": "sergi",
+   "ad": "Fener’in İhtişamı: Bizans ve Bizans Sonrası Sanatın Hazineleri",
+   "yer": "Sismanoglio Megaro, İstiklal Caddesi",
+   "not": "Randevuyla geziliyor.",
+   "son": "2027-01-30"
+  },
+  {
+   "k": "sergi",
+   "ad": "Yerli Sanayi, Uluslararası İtibar",
+   "yer": "Rahmi M. Koç Müzesi, Hasköy",
+   "not": "Sanayi tarihi.",
+   "son": "2027-02-07"
+  },
+  {
+   "k": "sergi",
+   "ad": "Türkiye’de Sanayi Mimarlığı",
+   "yer": "Salt Galata, Karaköy",
+   "not": "Ücretsiz.",
+   "son": "2027-02-14"
+  },
+  {
+   "k": "sergi",
+   "ad": "Kardan Arkadaşım: Sen Yine Gel",
+   "yer": "Türkiye İş Bankası Müzesi, Eminönü",
+   "not": "Sunay Akın. Ücretsiz.",
+   "son": "2027-02-28"
+  },
+  {
+   "k": "sergi",
+   "ad": "Kazlıçeşme’nin Altı Asırlık Hafızası",
+   "yer": "Kazlıçeşme Sanat, Zeytinburnu",
+   "not": "Ücretsiz.",
+   "son": "2027-02-28"
+  },
+  {
+   "k": "sergi",
+   "ad": "Cumhuriyetin Kamera Arkası",
+   "yer": "Pera Müzesi, Tepebaşı",
+   "not": "Basın fotoğrafları. Cuma 18.00–22.00 arası ücretsiz.",
+   "son": "2027-03-28"
+  },
+  {
+   "k": "sergi",
+   "ad": "Mehtabı Sürükledik Sularda: Bir Boğaziçi Hikâyesi",
+   "yer": "İstanbul Boğaz Müzesi",
+   "not": "Ücretsiz.",
+   "son": "2027-04-11"
+  },
+  {
+   "k": "sergi",
+   "ad": "Seyahat Sanatı",
+   "yer": "Meşher, Beyoğlu",
+   "not": "Sadberk Hanım ve Ömer Koç koleksiyonları. Ücretsiz.",
+   "son": "2027-05-23"
+  },
+  {
+   "k": "sergi",
+   "ad": "1914 Kuşağı: Tanıdığımız Ressamlar",
+   "yer": "Türkiye İş Bankası Resim Heykel Müzesi, Beyoğlu",
+   "not": "Ücretsiz.",
+   "son": "2027-07-12"
+  },
+  {
+   "k": "sergi",
+   "ad": "Osman Hamdi Bey",
+   "yer": "Pera Müzesi, Tepebaşı",
+   "not": "Koleksiyon sergisi. Cuma 18.00–22.00 arası ücretsiz."
+  },
+  {
+   "k": "sergi",
+   "ad": "İstanbul Tarihî Yarımada Model Sergisi",
+   "yer": "Miniatürk, Sütlüce",
+   "not": "Kalıcı sergi."
+  }
+ ],
+ "kitaplar": [
+  {
+   "ad": "Dünyaya Açılan İlk Sayfa",
+   "yazar": "Mavisel Yener",
+   "yayin": "Kronik Çocuk",
+   "not": "Eğitimci Comenius’un, çocuklar için resimli ders kitabı hazırlama serüveni. Aralık 2026’da çıktı.",
+   "tur": "Çocuk ve gençlik"
+  },
+  {
+   "ad": "Bu Kaygı Benim mi Çocuğumun mu?",
+   "yazar": "Meredith Elkins",
+   "yayin": "Say Yayınları",
+   "not": "Ebeveyn kaygısı ve çocuğun kaygısını beslemeden destek olmanın yolları.",
+   "tur": "Eğitim ve psikoloji"
+  },
+  {
+   "ad": "Yorgun Şehir İstanbul",
+   "yazar": "Haldun Hürel",
+   "yayin": "Alfa Yayıncılık",
+   "not": "İstanbul’un gündelik hayatı ve Boğaz kültürü.",
+   "tur": "Genel"
+  }
+ ]
+}
