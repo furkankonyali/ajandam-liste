@@ -1,6 +1,7 @@
 {
  "surum": 1,
  "hafta": "2026-12-28",
+ "guncel": "2026-12-30",
  "yerler": [
   {
    "k": "film",
@@ -83,7 +84,7 @@
    "k": "kutup",
    "ad": "Rami Kütüphanesi",
    "yer": "Eyüpsultan",
-   "not": "Eski Rami Kışlası’nda bebek, çocuk ve ihtisas salonları, sergiler ve atölyeler. Ücretsiz; bebek salonu randevulu.",
+   "not": "Eski Rami Kışlası’nda bebek, çocuk ve ihtisas salonları, sergiler ve atölyeler. 30 Aralık Çarşamba 18.00–19.30: deyimlerin kökeni üzerine ücretsiz Divan Sohbeti. Bebek salonu randevulu.",
    "url": "https://ramikutuphanesi.gov.tr/tr/etkinlikler"
   },
   {
@@ -117,6 +118,13 @@
    "yer": "Metrohan, Tünel",
    "not": "İBB ve Alman Arkeoloji Enstitüsü. Ücretsiz.",
    "son": "2027-01-03"
+  },
+  {
+   "k": "sergi",
+   "ad": "Kaçış Yok: Boubon",
+   "yer": "İstanbul Arkeoloji Müzeleri, Sultanahmet",
+   "not": "Yeni açıldı. Yurt dışından geri getirilen Boubon bronzları ve başka eserler.",
+   "url": "https://www.gazetebirlik.com/kultur-sanat/boubon-bronzlari-istanbulda-yeniden-bir-araya-geldi/1129391"
   },
   {
    "k": "sergi",
@@ -192,7 +200,7 @@
    "k": "sergi",
    "ad": "1914 Kuşağı: Tanıdığımız Ressamlar",
    "yer": "Türkiye İş Bankası Resim Heykel Müzesi, Beyoğlu",
-   "not": "Ücretsiz.",
+   "not": "31 Aralık’a kadar ücretsiz.",
    "son": "2027-07-12"
   },
   {
@@ -200,12 +208,6 @@
    "ad": "Osman Hamdi Bey",
    "yer": "Pera Müzesi, Tepebaşı",
    "not": "Koleksiyon sergisi. Cuma 18.00–22.00 arası ücretsiz."
-  },
-  {
-   "k": "sergi",
-   "ad": "İstanbul Tarihî Yarımada Model Sergisi",
-   "yer": "Miniatürk, Sütlüce",
-   "not": "Kalıcı sergi."
   }
  ],
  "kitaplar": [
