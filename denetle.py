@@ -41,8 +41,26 @@ for k in K:
 bir = next((x['ad'] for x in Y if x.get('one')), '')
 if any(bir == v['one'] for v in eski): h.append(f'haftanın etkinliği son 8 haftada önerildi: {bir}')
 gun(d.get('guncel'), 'guncel')
+# aile.json: Zeynep'in Keşfet sayfası (animasyon ve aile filmleri, diziler, çocuk atölyeleri)
+a = json.load(open('aile.json', encoding='utf-8'))
+if a.get('surum') != 1 or a.get('hafta') != d.get('hafta'): h.append('aile.json: surum 1, hafta kesfet.json ile aynı olmalı')
+gun(a.get('guncel'), 'aile guncel')
+for k in ('film', 'dizi', 'atolye'):
+    l = a.get(k, [])
+    if not 1 <= len(l) <= 40: h.append(f'aile {k}: 1-40 kayıt olmalı')
+    if len({x.get('ad') for x in l}) != len(l): h.append(f'aile {k}: yinelenen kayıt var')
+    for x in l:
+        if not x.get('ad') or not x.get('yer'): h.append(f'aile {k}: ad ya da yer eksik: {x}')
+        if x.get('url') and not x['url'].startswith('https://'): h.append(f"aile: bağlantı https olmalı: {x['ad']}")
+        if any(len(str(v)) > 400 for q, v in x.items() if q != 'url'): h.append(f"aile: metin çok uzun: {x['ad']}")
+        if k == 'film' or x.get('tarih'):
+            t = gun(x.get('tarih'), x.get('ad'))
+            if k == 'film' and t and b and not b - D.timedelta(42) <= t <= b + D.timedelta(100): h.append(f"aile filmi aralık dışında: {x['ad']}")
+        if x.get('son') and b:
+            t = gun(x['son'], x['ad'])
+            if t and t < b: h.append(f"aile: süresi bitmiş: {x['ad']}")
 if not h and '--kaydet' in sys.argv:
     ge[d['hafta']] = {'one': bir, 'muze': [x['ad'] for x in Y if x['k'] == 'muze'], 'kutup': [x['ad'] for x in Y if x['k'] == 'kutup'], 'kitap': [k['ad'] for k in K]}
     json.dump(ge, open('gecmis.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}")
+print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}; aile: film {len(a['film'])}, dizi {len(a['dizi'])}, atölye {len(a['atolye'])}")
 sys.exit(bool(h))

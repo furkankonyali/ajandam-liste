@@ -1,0 +1,198 @@
+{
+ "surum": 1,
+ "hafta": "2026-12-28",
+ "guncel": "2026-12-30",
+ "film": [
+  {
+   "tarih": "2027-01-01",
+   "ad": "Patiler: Sevimli Kahramanlar",
+   "yer": "Animasyon"
+  },
+  {
+   "tarih": "2027-01-08",
+   "ad": "Vahşi Orman (Wildwood)",
+   "yer": "Animasyon, fantastik, macera"
+  },
+  {
+   "tarih": "2027-01-08",
+   "ad": "Ralli: Süper Yarışçılar",
+   "yer": "Animasyon",
+   "not": "Paris’ten piramitlere uzanan yarış."
+  },
+  {
+   "tarih": "2027-01-15",
+   "ad": "Kral Şakir: 1001 Gece",
+   "yer": "Yerli animasyon"
+  },
+  {
+   "tarih": "2027-01-15",
+   "ad": "Angry Birds Filmi 3",
+   "yer": "Animasyon"
+  },
+  {
+   "tarih": "2027-01-22",
+   "ad": "Asteriks: Nubia Krallığı",
+   "yer": "Animasyon, macera",
+   "not": "Karne günü vizyonda."
+  },
+  {
+   "tarih": "2027-01-22",
+   "ad": "Sihirli Tüy Kalem",
+   "yer": "Animasyon, fantastik, macera",
+   "not": "Karne günü vizyonda."
+  },
+  {
+   "tarih": "2027-01-22",
+   "ad": "Çifte Kumrular",
+   "yer": "Animasyon",
+   "not": "Karne günü vizyonda."
+  },
+  {
+   "tarih": "2027-01-22",
+   "ad": "Jumanji: Büyük Kaçış",
+   "yer": "Macera, komedi",
+   "not": "Animasyon değil; yaş işaretine bakın."
+  },
+  {
+   "tarih": "2027-02-05",
+   "ad": "Buz Devri: Kaynama Noktası",
+   "yer": "Animasyon, komedi, macera",
+   "not": "Yarıyıl tatilinin son cuma günü vizyonda."
+  },
+  {
+   "tarih": "2027-02-12",
+   "ad": "11 Ayın Sultanı",
+   "yer": "Animasyon"
+  },
+  {
+   "tarih": "2027-02-19",
+   "ad": "Hazine Takipçileri",
+   "yer": "Animasyon"
+  },
+  {
+   "tarih": "2027-02-19",
+   "ad": "Küçük Penguen Pororo: Tatlı Kalesi Macerası",
+   "yer": "Animasyon, fantastik, macera"
+  },
+  {
+   "tarih": "2027-02-26",
+   "ad": "CoComelon Filmi",
+   "yer": "Animasyon, müzik"
+  },
+  {
+   "tarih": "2027-03-05",
+   "ad": "Gatto",
+   "yer": "Animasyon, komedi, macera",
+   "not": "Pixar’ın Venedik’te geçen kedi hikâyesi."
+  },
+  {
+   "tarih": "2027-03-05",
+   "ad": "İstanbul Muhafızları: Büyük Kuşatma",
+   "yer": "Animasyon"
+  },
+  {
+   "tarih": "2027-03-19",
+   "ad": "Kirpi Sonic 4",
+   "yer": "Macera"
+  },
+  {
+   "tarih": "2027-03-26",
+   "ad": "Aslan Hürkuş 5: Tüm Kahramanlar",
+   "yer": "Animasyon"
+  },
+  {
+   "tarih": "2027-03-26",
+   "ad": "Deniz Kızı Marmara",
+   "yer": "Aile, komedi, macera"
+  }
+ ],
+ "dizi": [
+  {
+   "tarih": "2027-01-01",
+   "ad": "Mark Rober: Geleceğin Mucitleri",
+   "yer": "Netflix",
+   "not": "Minik mucitlerin yarıştığı deney programı. Kalan bölümler 8 Ocak’ta."
+  },
+  {
+   "tarih": "2027-01-01",
+   "ad": "Bir Yanım Üsküp",
+   "yer": "TRT Türk, cuma 20.00",
+   "not": "Kökleri Balkanlara uzanan bir ailenin ve iki kardeşin hikâyesi."
+  },
+  {
+   "tarih": "2027-02-01",
+   "ad": "Gabby’nin Hayal Evi, 15. sezon",
+   "yer": "Netflix",
+   "not": "Okul öncesi çocuklar için."
+  },
+  {
+   "tarih": "2027-03-01",
+   "ad": "Susam Sokağı, 57. sezonun 2. kısmı",
+   "yer": "Netflix",
+   "not": "Okul öncesi çocuklar için."
+  },
+  {
+   "tarih": "2027-04-20",
+   "ad": "Motel Transilvanya",
+   "yer": "Netflix",
+   "not": "Drac ve Mavis’in ailesi Kaliforniya’ya taşınıyor. Animasyon dizi."
+  },
+  {
+   "ad": "Güneşli Günler",
+   "yer": "TRT 1, perşembe",
+   "not": "Aralık 2026’da başladı. Üniversite sınavında birinci olan bir Yörük kızı ve ailesinin İstanbul’a taşınması."
+  },
+  {
+   "ad": "Evlilik Güzeldir",
+   "yer": "TRT 1, pazartesi 20.00",
+   "not": "Eylül 2026’da başladı. Beş kızıyla yaşayan bir nikâh memurunun ailesi."
+  },
+  {
+   "ad": "Gönül Dağı",
+   "yer": "TRT 1, cumartesi",
+   "not": "Yeni bölümleri sürüyor."
+  }
+ ],
+ "atolye": [
+  {
+   "ad": "Tuvalde Sürreal Hayvanlar Atölyesi",
+   "yer": "Dijital Deneyim Merkezi",
+   "not": "7–13 yaş. 17 Ocak Pazar 13.30–14.30. Biletli.",
+   "son": "2027-01-17",
+   "url": "https://kultur.istanbul/etkinlik/cocuk-atolyeleri-3/"
+  },
+  {
+   "ad": "Eriyen Saatler Atölyesi",
+   "yer": "Dijital Deneyim Merkezi",
+   "not": "7–13 yaş. 16 Ocak Cumartesi 13.30–14.30. Biletli.",
+   "son": "2027-01-16",
+   "url": "https://kultur.istanbul/etkinlik/cocuk-atolyeleri-3/"
+  },
+  {
+   "ad": "Hikâye Anlatıcılığı ve Kukla Atölyesi",
+   "yer": "AKM Çocuk Sanat Merkezi, Taksim",
+   "not": "7–11 yaş. 3, 10 ve 17 Ocak. Biletli.",
+   "son": "2027-01-17",
+   "url": "https://biletinial.com/tr-tr/kids"
+  },
+  {
+   "ad": "Çizgi Roman Atölyesi",
+   "yer": "AKM Çocuk Sanat Merkezi, Taksim",
+   "not": "2–16 Ocak arasında. Biletli.",
+   "son": "2027-01-16",
+   "url": "https://biletinial.com/tr-tr/kids"
+  },
+  {
+   "ad": "Müzelerde çocuk atölyeleri",
+   "yer": "Arter, Pera, Topkapı, Dolmabahçe ve öbür müzeler",
+   "not": "Yaş gruplarına göre atölyeler. Güncel gün ve saatler sayfadaki takvimde.",
+   "url": "https://qbicart.com/cocuklar-icin-muzeler"
+  },
+  {
+   "ad": "Rami Kütüphanesi çocuk etkinlikleri",
+   "yer": "Eyüpsultan",
+   "not": "Bebek kütüphanesinde serbest oyun saati ve çocuk atölyeleri. Ücretsiz; bazıları randevulu.",
+   "url": "https://ramikutuphanesi.gov.tr/tr/etkinlikler/tum-etkinlikler"
+  }
+ ]
+}
