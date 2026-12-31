@@ -37,7 +37,11 @@ try: ge = json.load(open('gecmis.json', encoding='utf-8'))
 except FileNotFoundError: ge = {}
 eski = [v for k, v in sorted(ge.items()) if k < str(d.get('hafta'))][-8:]
 for k in K:
-    if any(k.get('ad') in v['kitap'] for v in eski): h.append(f"kitap son 8 haftada önerildi: {k['ad']}")
+    if any(k.get('ad') in v['kitap'] for hf, v in ge.items() if hf < str(d.get('hafta'))): h.append(f"kitap daha önce önerildi: {k['ad']}")
+# Akademi Postası her sayıda farklı yer önersin: en az bir müze ve bir kütüphane son 12 haftada çıkmamış olmalı
+on2 = [v for hf, v in sorted(ge.items()) if hf < str(d.get('hafta'))][-12:]
+for tk, ad2 in (('muze', 'müze'), ('kutup', 'kütüphane')):
+    if not any(y.get('k') == tk and all(y['ad'] not in v[tk] for v in on2) for y in Y): h.append(f'son 12 haftada çıkmamış en az 1 {ad2} olmalı')
 bir = next((x['ad'] for x in Y if x.get('one')), '')
 if any(bir == v['one'] for v in eski): h.append(f'haftanın etkinliği son 8 haftada önerildi: {bir}')
 gun(d.get('guncel'), 'guncel')
