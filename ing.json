@@ -1,0 +1,1607 @@
+{
+ "surum": 1,
+ "hafta": "2026-12-28",
+ "guncel": "2026-12-31",
+ "test": [
+  {
+   "id": "t0-1",
+   "hafta": "2026-12-28",
+   "sv": 0,
+   "soru": "My sister ---- her teeth twice a day.",
+   "sec": [
+    "brushes",
+    "to brush",
+    "brush",
+    "brushing"
+   ],
+   "dogru": 0
+  },
+  {
+   "id": "t0-2",
+   "hafta": "2026-12-28",
+   "sv": 0,
+   "soru": "We ---- a new car last month.",
+   "sec": [
+    "buy",
+    "buying",
+    "have bought",
+    "bought"
+   ],
+   "dogru": 3
+  },
+  {
+   "id": "t0-3",
+   "hafta": "2026-12-28",
+   "sv": 0,
+   "soru": "There are ---- apples in the basket.",
+   "sec": [
+    "any",
+    "a few",
+    "a little",
+    "much"
+   ],
+   "dogru": 1
+  },
+  {
+   "id": "t1-1",
+   "hafta": "2026-12-28",
+   "sv": 1,
+   "soru": "I ---- my keys, so I can't get in.",
+   "sec": [
+    "was losing",
+    "am lost",
+    "have lost",
+    "lose"
+   ],
+   "dogru": 2
+  },
+  {
+   "id": "t1-2",
+   "hafta": "2026-12-28",
+   "sv": 1,
+   "soru": "If I ---- you, I would talk to her.",
+   "sec": [
+    "am",
+    "were",
+    "have been",
+    "will be"
+   ],
+   "dogru": 1
+  },
+  {
+   "id": "t1-3",
+   "hafta": "2026-12-28",
+   "sv": 1,
+   "soru": "This is the restaurant ---- we first met.",
+   "sec": [
+    "who",
+    "which",
+    "where",
+    "what"
+   ],
+   "dogru": 2
+  },
+  {
+   "id": "t2-1",
+   "hafta": "2026-12-28",
+   "sv": 2,
+   "soru": "The suspect denied ---- the money.",
+   "sec": [
+    "to take",
+    "taking",
+    "took",
+    "take"
+   ],
+   "dogru": 1
+  },
+  {
+   "id": "t2-2",
+   "hafta": "2026-12-28",
+   "sv": 2,
+   "soru": "By the time you arrive, the meeting ----.",
+   "sec": [
+    "has finished",
+    "finished",
+    "was finishing",
+    "will have finished"
+   ],
+   "dogru": 3
+  },
+  {
+   "id": "t2-3",
+   "hafta": "2026-12-28",
+   "sv": 2,
+   "soru": "The match was called ---- because of the storm, so nobody played.",
+   "sec": [
+    "in",
+    "for",
+    "on",
+    "off"
+   ],
+   "dogru": 3
+  },
+  {
+   "id": "t3-1",
+   "hafta": "2026-12-28",
+   "sv": 3,
+   "soru": "Rarely ---- such a convincing performance.",
+   "sec": [
+    "did I saw",
+    "have I seen",
+    "I have seen",
+    "I saw"
+   ],
+   "dogru": 1
+  },
+  {
+   "id": "t3-2",
+   "hafta": "2026-12-28",
+   "sv": 3,
+   "soru": "The minister came under ---- criticism for his handling of the crisis.",
+   "sec": [
+    "tall",
+    "rapid",
+    "thick",
+    "scathing"
+   ],
+   "dogru": 3
+  },
+  {
+   "id": "t3-3",
+   "hafta": "2026-12-28",
+   "sv": 3,
+   "soru": "Were it not for your help, we ---- in serious trouble now.",
+   "sec": [
+    "will be",
+    "would be",
+    "had been",
+    "are"
+   ],
+   "dogru": 1
+  }
+ ],
+ "kelime": [
+  {
+   "sv": 0,
+   "k": "advice",
+   "a": "öğüt, tavsiye",
+   "o": "Can you give me some advice?"
+  },
+  {
+   "sv": 0,
+   "k": "borrow",
+   "a": "ödünç almak",
+   "o": "Can I borrow your pen?"
+  },
+  {
+   "sv": 0,
+   "k": "busy",
+   "a": "meşgul",
+   "o": "I am very busy this week."
+  },
+  {
+   "sv": 0,
+   "k": "careful",
+   "a": "dikkatli",
+   "o": "Be careful on the stairs."
+  },
+  {
+   "sv": 0,
+   "k": "cheap",
+   "a": "ucuz",
+   "o": "This shop is cheap and clean."
+  },
+  {
+   "sv": 0,
+   "k": "decide",
+   "a": "karar vermek",
+   "o": "We decided to stay at home."
+  },
+  {
+   "sv": 0,
+   "k": "difficult",
+   "a": "zor",
+   "o": "The exam was not difficult."
+  },
+  {
+   "sv": 0,
+   "k": "early",
+   "a": "erken",
+   "o": "She gets up early every day."
+  },
+  {
+   "sv": 0,
+   "k": "forget",
+   "a": "unutmak",
+   "o": "Don't forget your umbrella."
+  },
+  {
+   "sv": 0,
+   "k": "guest",
+   "a": "misafir",
+   "o": "We have guests this evening."
+  },
+  {
+   "sv": 0,
+   "k": "healthy",
+   "a": "sağlıklı",
+   "o": "Fruit is a healthy snack."
+  },
+  {
+   "sv": 0,
+   "k": "invite",
+   "a": "davet etmek",
+   "o": "They invited us to dinner."
+  },
+  {
+   "sv": 0,
+   "k": "journey",
+   "a": "yolculuk",
+   "o": "The journey took three hours."
+  },
+  {
+   "sv": 0,
+   "k": "loud",
+   "a": "gürültülü, yüksek sesli",
+   "o": "The music is too loud."
+  },
+  {
+   "sv": 0,
+   "k": "neighbour",
+   "a": "komşu",
+   "o": "Our neighbour has two cats."
+  },
+  {
+   "sv": 0,
+   "k": "quiet",
+   "a": "sessiz",
+   "o": "The library is very quiet."
+  },
+  {
+   "sv": 0,
+   "k": "remember",
+   "a": "hatırlamak",
+   "o": "I remember his name."
+  },
+  {
+   "sv": 0,
+   "k": "similar",
+   "a": "benzer",
+   "o": "Our bags are very similar."
+  },
+  {
+   "sv": 0,
+   "k": "travel",
+   "a": "seyahat etmek",
+   "o": "I love to travel by train."
+  },
+  {
+   "sv": 0,
+   "k": "weather",
+   "a": "hava durumu",
+   "o": "The weather is nice today."
+  },
+  {
+   "sv": 1,
+   "k": "achieve",
+   "a": "başarmak, elde etmek",
+   "o": "She achieved her goal last year."
+  },
+  {
+   "sv": 1,
+   "k": "although",
+   "a": "-e rağmen, -dığı hâlde",
+   "o": "Although it was late, we went out."
+  },
+  {
+   "sv": 1,
+   "k": "apologise",
+   "a": "özür dilemek",
+   "o": "He apologised for being late."
+  },
+  {
+   "sv": 1,
+   "k": "attitude",
+   "a": "tutum",
+   "o": "She has a positive attitude to work."
+  },
+  {
+   "sv": 1,
+   "k": "behaviour",
+   "a": "davranış",
+   "o": "His behaviour surprised everyone."
+  },
+  {
+   "sv": 1,
+   "k": "complain",
+   "a": "şikâyet etmek",
+   "o": "They complained about the food."
+  },
+  {
+   "sv": 1,
+   "k": "confident",
+   "a": "kendinden emin",
+   "o": "He looks confident on stage."
+  },
+  {
+   "sv": 1,
+   "k": "depend on",
+   "a": "-e bağlı olmak",
+   "o": "It depends on the weather."
+  },
+  {
+   "sv": 1,
+   "k": "encourage",
+   "a": "teşvik etmek",
+   "o": "My teacher encouraged me to write."
+  },
+  {
+   "sv": 1,
+   "k": "environment",
+   "a": "çevre",
+   "o": "We must protect the environment."
+  },
+  {
+   "sv": 1,
+   "k": "experience",
+   "a": "deneyim",
+   "o": "She has a lot of experience."
+  },
+  {
+   "sv": 1,
+   "k": "improve",
+   "a": "geliştirmek, gelişmek",
+   "o": "I want to improve my English."
+  },
+  {
+   "sv": 1,
+   "k": "increase",
+   "a": "artmak, artırmak",
+   "o": "Prices increased last month."
+  },
+  {
+   "sv": 1,
+   "k": "manage to",
+   "a": "-meyi başarmak",
+   "o": "We managed to find a taxi."
+  },
+  {
+   "sv": 1,
+   "k": "opinion",
+   "a": "görüş",
+   "o": "What is your opinion?"
+  },
+  {
+   "sv": 1,
+   "k": "opportunity",
+   "a": "fırsat",
+   "o": "This is a great opportunity."
+  },
+  {
+   "sv": 1,
+   "k": "prevent",
+   "a": "önlemek",
+   "o": "Exercise helps prevent illness."
+  },
+  {
+   "sv": 1,
+   "k": "reduce",
+   "a": "azaltmak",
+   "o": "We should reduce our waste."
+  },
+  {
+   "sv": 1,
+   "k": "responsible",
+   "a": "sorumlu",
+   "o": "Who is responsible for this class?"
+  },
+  {
+   "sv": 1,
+   "k": "suggest",
+   "a": "önermek",
+   "o": "I suggest taking a short break."
+  },
+  {
+   "sv": 2,
+   "k": "acknowledge",
+   "a": "kabul etmek, onaylamak",
+   "o": "He acknowledged that he was wrong."
+  },
+  {
+   "sv": 2,
+   "k": "assess",
+   "a": "değerlendirmek",
+   "o": "We need to assess the risks."
+  },
+  {
+   "sv": 2,
+   "k": "beneficial",
+   "a": "yararlı",
+   "o": "Reading is beneficial for children."
+  },
+  {
+   "sv": 2,
+   "k": "considerable",
+   "a": "hatırı sayılır, önemli ölçüde",
+   "o": "It took a considerable amount of time."
+  },
+  {
+   "sv": 2,
+   "k": "contribute to",
+   "a": "-e katkıda bulunmak",
+   "o": "Everyone contributed to the project."
+  },
+  {
+   "sv": 2,
+   "k": "crucial",
+   "a": "çok önemli",
+   "o": "Trust is crucial in a team."
+  },
+  {
+   "sv": 2,
+   "k": "diminish",
+   "a": "azalmak, azaltmak",
+   "o": "His interest in the game diminished."
+  },
+  {
+   "sv": 2,
+   "k": "emphasise",
+   "a": "vurgulamak",
+   "o": "She emphasised the need for patience."
+  },
+  {
+   "sv": 2,
+   "k": "establish",
+   "a": "kurmak",
+   "o": "The school was established in 1995."
+  },
+  {
+   "sv": 2,
+   "k": "evidence",
+   "a": "kanıt",
+   "o": "There is little evidence for this claim."
+  },
+  {
+   "sv": 2,
+   "k": "implement",
+   "a": "uygulamaya koymak",
+   "o": "The plan will be implemented in May."
+  },
+  {
+   "sv": 2,
+   "k": "inevitable",
+   "a": "kaçınılmaz",
+   "o": "Change is inevitable."
+  },
+  {
+   "sv": 2,
+   "k": "maintain",
+   "a": "sürdürmek, korumak",
+   "o": "It is hard to maintain a routine."
+  },
+  {
+   "sv": 2,
+   "k": "neglect",
+   "a": "ihmal etmek",
+   "o": "Do not neglect your health."
+  },
+  {
+   "sv": 2,
+   "k": "perceive",
+   "a": "algılamak",
+   "o": "Children perceive the world differently."
+  },
+  {
+   "sv": 2,
+   "k": "reluctant",
+   "a": "isteksiz",
+   "o": "He was reluctant to answer."
+  },
+  {
+   "sv": 2,
+   "k": "resilience",
+   "a": "yılmazlık, dayanıklılık",
+   "o": "Resilience can be learned over time."
+  },
+  {
+   "sv": 2,
+   "k": "sustain",
+   "a": "sürdürmek",
+   "o": "How can we sustain their attention?"
+  },
+  {
+   "sv": 2,
+   "k": "underestimate",
+   "a": "hafife almak",
+   "o": "Never underestimate a quiet student."
+  },
+  {
+   "sv": 2,
+   "k": "valid",
+   "a": "geçerli",
+   "o": "You have a valid point."
+  },
+  {
+   "sv": 3,
+   "k": "alleviate",
+   "a": "hafifletmek",
+   "o": "The new road alleviated the traffic."
+  },
+  {
+   "sv": 3,
+   "k": "ambiguous",
+   "a": "belirsiz, iki anlamlı",
+   "o": "His answer was deliberately ambiguous."
+  },
+  {
+   "sv": 3,
+   "k": "coherent",
+   "a": "tutarlı",
+   "o": "She gave a coherent explanation."
+  },
+  {
+   "sv": 3,
+   "k": "compelling",
+   "a": "ikna edici, sürükleyici",
+   "o": "They made a compelling argument."
+  },
+  {
+   "sv": 3,
+   "k": "discrepancy",
+   "a": "tutarsızlık, fark",
+   "o": "There is a discrepancy between the two reports."
+  },
+  {
+   "sv": 3,
+   "k": "elicit",
+   "a": "ortaya çıkarmak (tepki, bilgi)",
+   "o": "The question elicited an honest response."
+  },
+  {
+   "sv": 3,
+   "k": "exacerbate",
+   "a": "kötüleştirmek",
+   "o": "Stress can exacerbate the problem."
+  },
+  {
+   "sv": 3,
+   "k": "foster",
+   "a": "geliştirmek, beslemek",
+   "o": "Good schools foster curiosity."
+  },
+  {
+   "sv": 3,
+   "k": "implicit",
+   "a": "örtük",
+   "o": "There was an implicit criticism in his words."
+  },
+  {
+   "sv": 3,
+   "k": "inherent",
+   "a": "doğasında olan",
+   "o": "Every choice has its inherent risks."
+  },
+  {
+   "sv": 3,
+   "k": "meticulous",
+   "a": "titiz",
+   "o": "She is meticulous about details."
+  },
+  {
+   "sv": 3,
+   "k": "notion",
+   "a": "düşünce, kavram",
+   "o": "He rejected the notion of a fixed talent."
+  },
+  {
+   "sv": 3,
+   "k": "plausible",
+   "a": "akla yatkın",
+   "o": "That sounds like a plausible reason."
+  },
+  {
+   "sv": 3,
+   "k": "profound",
+   "a": "derin",
+   "o": "The book had a profound effect on me."
+  },
+  {
+   "sv": 3,
+   "k": "prone to",
+   "a": "-e yatkın",
+   "o": "He is prone to making hasty decisions."
+  },
+  {
+   "sv": 3,
+   "k": "reconcile",
+   "a": "uzlaştırmak, bağdaştırmak",
+   "o": "It is hard to reconcile the two views."
+  },
+  {
+   "sv": 3,
+   "k": "scrutiny",
+   "a": "inceleme, mercek altı",
+   "o": "The decision came under close scrutiny."
+  },
+  {
+   "sv": 3,
+   "k": "subtle",
+   "a": "ince, güç fark edilen",
+   "o": "There is a subtle difference in meaning."
+  },
+  {
+   "sv": 3,
+   "k": "undermine",
+   "a": "zayıflatmak, sarsmak",
+   "o": "Constant criticism undermines confidence."
+  },
+  {
+   "sv": 3,
+   "k": "unprecedented",
+   "a": "benzeri görülmemiş",
+   "o": "The event drew unprecedented interest."
+  }
+ ],
+ "cumle": [
+  {
+   "id": "c0-1",
+   "sv": 0,
+   "tr": "Her sabah yedide kalkarım.",
+   "en": "I get up at seven every morning."
+  },
+  {
+   "id": "c0-2",
+   "sv": 0,
+   "tr": "Dün akşam bir film izledik.",
+   "en": "We watched a film yesterday evening."
+  },
+  {
+   "id": "c0-3",
+   "sv": 0,
+   "tr": "Bu kitap o kitaptan daha ilginç.",
+   "en": "This book is more interesting than that one."
+  },
+  {
+   "id": "c0-4",
+   "sv": 0,
+   "tr": "Bana yardım edebilir misin?",
+   "en": "Can you help me?"
+  },
+  {
+   "id": "c0-5",
+   "sv": 0,
+   "tr": "Yarın hava güneşli olacak.",
+   "en": "It will be sunny tomorrow."
+  },
+  {
+   "id": "c0-6",
+   "sv": 0,
+   "tr": "Kız kardeşim hastanede çalışıyor.",
+   "en": "My sister works in a hospital."
+  },
+  {
+   "id": "c0-7",
+   "sv": 0,
+   "tr": "Şu anda yemek yapıyorum.",
+   "en": "I am cooking now."
+  },
+  {
+   "id": "c0-8",
+   "sv": 0,
+   "tr": "Buzdolabında hiç süt yok.",
+   "en": "There isn't any milk in the fridge."
+  },
+  {
+   "id": "c0-9",
+   "sv": 0,
+   "tr": "Hafta sonu ne yaptın?",
+   "en": "What did you do at the weekend?"
+  },
+  {
+   "id": "c0-10",
+   "sv": 0,
+   "tr": "Otobüs durağı okulun karşısında.",
+   "en": "The bus stop is opposite the school."
+  },
+  {
+   "id": "c0-11",
+   "sv": 0,
+   "tr": "Çok yorgunum, erken yatacağım.",
+   "en": "I am very tired, so I am going to go to bed early."
+  },
+  {
+   "id": "c0-12",
+   "sv": 0,
+   "tr": "Çocuklar bahçede oynuyor.",
+   "en": "The children are playing in the garden."
+  },
+  {
+   "id": "c1-1",
+   "sv": 1,
+   "tr": "Yağmur yağarsa pikniğe gitmeyeceğiz.",
+   "en": "If it rains, we won't go on a picnic."
+  },
+  {
+   "id": "c1-2",
+   "sv": 1,
+   "tr": "On yıldır bu okulda çalışıyorum.",
+   "en": "I have been working at this school for ten years."
+  },
+  {
+   "id": "c1-3",
+   "sv": 1,
+   "tr": "Telefonum çaldığında duş alıyordum.",
+   "en": "I was taking a shower when my phone rang."
+  },
+  {
+   "id": "c1-4",
+   "sv": 1,
+   "tr": "Bu köprü yüz yıl önce yapıldı.",
+   "en": "This bridge was built a hundred years ago."
+  },
+  {
+   "id": "c1-5",
+   "sv": 1,
+   "tr": "Eskiden her gün gazete okurdum.",
+   "en": "I used to read a newspaper every day."
+  },
+  {
+   "id": "c1-6",
+   "sv": 1,
+   "tr": "Daha önce hiç Bursa’ya gittin mi?",
+   "en": "Have you ever been to Bursa?"
+  },
+  {
+   "id": "c1-7",
+   "sv": 1,
+   "tr": "Keşke daha çok zamanım olsa.",
+   "en": "I wish I had more time."
+  },
+  {
+   "id": "c1-8",
+   "sv": 1,
+   "tr": "Bana nerede yaşadığımı sordu.",
+   "en": "He asked me where I lived."
+  },
+  {
+   "id": "c1-9",
+   "sv": 1,
+   "tr": "Toplantıya geç kaldığım için özür dilerim.",
+   "en": "I apologise for being late for the meeting."
+  },
+  {
+   "id": "c1-10",
+   "sv": 1,
+   "tr": "Kapıyı açan adam benim komşum.",
+   "en": "The man who opened the door is my neighbour."
+  },
+  {
+   "id": "c1-11",
+   "sv": 1,
+   "tr": "Seninle tanışmayı dört gözle bekliyorum.",
+   "en": "I am looking forward to meeting you."
+  },
+  {
+   "id": "c1-12",
+   "sv": 1,
+   "tr": "Bu soruyu cevaplamak zorunda değilsin.",
+   "en": "You don't have to answer this question."
+  },
+  {
+   "id": "c2-1",
+   "sv": 2,
+   "tr": "Daha dikkatli olsaydın bu hatayı yapmazdın.",
+   "en": "If you had been more careful, you wouldn't have made this mistake."
+  },
+  {
+   "id": "c2-2",
+   "sv": 2,
+   "tr": "Sen geldiğinde raporu bitirmiş olacağım.",
+   "en": "I will have finished the report by the time you arrive."
+  },
+  {
+   "id": "c2-3",
+   "sv": 2,
+   "tr": "Yoğun trafiğe rağmen zamanında vardık.",
+   "en": "Despite the heavy traffic, we arrived on time."
+  },
+  {
+   "id": "c2-4",
+   "sv": 2,
+   "tr": "Çocukların oyun yoluyla öğrendiği düşünülüyor.",
+   "en": "Children are thought to learn through play."
+  },
+  {
+   "id": "c2-5",
+   "sv": 2,
+   "tr": "Öğretmenler ne kadar çok dinlerse öğrenciler o kadar çok konuşur.",
+   "en": "The more teachers listen, the more students talk."
+  },
+  {
+   "id": "c2-6",
+   "sv": 2,
+   "tr": "Teklifi reddettiğine pişman oldu.",
+   "en": "He regretted turning down the offer."
+  },
+  {
+   "id": "c2-7",
+   "sv": 2,
+   "tr": "Raporu yarına kadar göndermeniz gerekiyor.",
+   "en": "You are required to send the report by tomorrow."
+  },
+  {
+   "id": "c2-8",
+   "sv": 2,
+   "tr": "Arabamı tamir ettirmem gerek.",
+   "en": "I need to have my car repaired."
+  },
+  {
+   "id": "c2-9",
+   "sv": 2,
+   "tr": "Sorunun ne olduğunu anlamak uzun sürdü.",
+   "en": "It took a long time to understand what the problem was."
+  },
+  {
+   "id": "c2-10",
+   "sv": 2,
+   "tr": "Kitabın yazarı olduğu söylenen adam onu hiç okumamış.",
+   "en": "The man who is said to have written the book has never read it."
+  },
+  {
+   "id": "c2-11",
+   "sv": 2,
+   "tr": "Ne yapacağımı bilmediğim için sessiz kaldım.",
+   "en": "Not knowing what to do, I kept quiet."
+  },
+  {
+   "id": "c2-12",
+   "sv": 2,
+   "tr": "Toplantı ertelenmeseydi şimdi orada olurduk.",
+   "en": "If the meeting hadn't been postponed, we would be there now."
+  },
+  {
+   "id": "c3-1",
+   "sv": 3,
+   "tr": "Eve varır varmaz elektrikler kesildi.",
+   "en": "No sooner had we arrived home than the power went out."
+  },
+  {
+   "id": "c3-2",
+   "sv": 3,
+   "tr": "Yardımın olmasaydı bu projeyi bitiremezdik.",
+   "en": "Had it not been for your help, we could not have finished this project."
+  },
+  {
+   "id": "c3-3",
+   "sv": 3,
+   "tr": "Bu kararın sonuçları ancak yıllar sonra anlaşılacak.",
+   "en": "Only years later will the consequences of this decision be understood."
+  },
+  {
+   "id": "c3-4",
+   "sv": 3,
+   "tr": "Eleştiri, yapıcı olduğu sürece memnuniyetle karşılanır.",
+   "en": "Criticism is welcome as long as it is constructive."
+  },
+  {
+   "id": "c3-5",
+   "sv": 3,
+   "tr": "Araştırmanın bulguları yaygın kanıyla çelişiyor.",
+   "en": "The findings of the study contradict the common belief."
+  },
+  {
+   "id": "c3-6",
+   "sv": 3,
+   "tr": "Sorunu görmezden gelmek onu yalnızca daha da kötüleştirir.",
+   "en": "Turning a blind eye to the problem will only exacerbate it."
+  },
+  {
+   "id": "c3-7",
+   "sv": 3,
+   "tr": "Ne kadar deneyimli olursa olsun herkes hata yapabilir.",
+   "en": "However experienced they may be, anyone can make mistakes."
+  },
+  {
+   "id": "c3-8",
+   "sv": 3,
+   "tr": "Öğretmenin rolü bilgi aktarmaktan ibaret değildir.",
+   "en": "The teacher's role is by no means limited to passing on knowledge."
+  },
+  {
+   "id": "c3-9",
+   "sv": 3,
+   "tr": "Konuyu artık ciddiye almamızın zamanı geldi.",
+   "en": "It is high time we took the matter seriously."
+  },
+  {
+   "id": "c3-10",
+   "sv": 3,
+   "tr": "Bu yöntemin etkili olup olmadığı henüz kesin değil.",
+   "en": "Whether this method is effective remains to be seen."
+  },
+  {
+   "id": "c3-11",
+   "sv": 3,
+   "tr": "Beni en çok etkileyen şey onun sabrıydı.",
+   "en": "What impressed me most was her patience."
+  },
+  {
+   "id": "c3-12",
+   "sv": 3,
+   "tr": "Kurallar, kimse dışarıda kalmasın diye değiştirildi.",
+   "en": "The rules were changed lest anyone be left out."
+  }
+ ],
+ "soru": [
+  {
+   "id": "s0-1",
+   "sv": 0,
+   "soru": "She ---- to work by bus every day.",
+   "sec": [
+    "go",
+    "gone",
+    "going",
+    "goes"
+   ],
+   "dogru": 3,
+   "cozum": "“Every day” geniş zaman ister; “she” ile fiil -es alır: goes."
+  },
+  {
+   "id": "s0-2",
+   "sv": 0,
+   "soru": "We ---- dinner when the phone rang.",
+   "sec": [
+    "will have",
+    "have",
+    "are having",
+    "were having"
+   ],
+   "dogru": 3,
+   "cozum": "Telefon çaldığı anda sürmekte olan eylem Past Continuous ile anlatılır: were having."
+  },
+  {
+   "id": "s0-3",
+   "sv": 0,
+   "soru": "This bag is ---- than that one.",
+   "sec": [
+    "more expensive",
+    "the most expensive",
+    "most expensive",
+    "expensive"
+   ],
+   "dogru": 0,
+   "cozum": "“Than” karşılaştırma ister. Uzun sıfatlar “more” alır: more expensive."
+  },
+  {
+   "id": "s0-4",
+   "sv": 0,
+   "soru": "There isn't ---- milk in the fridge.",
+   "sec": [
+    "any",
+    "many",
+    "some of",
+    "a few"
+   ],
+   "dogru": 0,
+   "cozum": "Olumsuz cümlede sayılamayan “milk” ile “any” kullanılır. “Many” ve “a few” sayılabilenlerle gelir."
+  },
+  {
+   "id": "s0-5",
+   "sv": 0,
+   "soru": "You ---- wear a seat belt in the car. It's the law.",
+   "sec": [
+    "might",
+    "could",
+    "must",
+    "would"
+   ],
+   "dogru": 2,
+   "cozum": "“Yasa” dendiğine göre zorunluluk var: must."
+  },
+  {
+   "id": "s0-6",
+   "sv": 0,
+   "soru": "I have lived in this city ---- 2010.",
+   "sec": [
+    "for",
+    "since",
+    "during",
+    "ago"
+   ],
+   "dogru": 1,
+   "cozum": "Başlangıç noktası (2010) verildiğinde “since”, süre verildiğinde (ten years) “for” kullanılır."
+  },
+  {
+   "id": "s0-7",
+   "sv": 0,
+   "soru": "It's dark in here. Could you turn ---- the light?",
+   "sec": [
+    "on",
+    "over",
+    "off",
+    "down"
+   ],
+   "dogru": 0,
+   "cozum": "Karanlık olduğuna göre ışığın açılması isteniyor: turn on. “Turn off” kapatmak demektir."
+  },
+  {
+   "id": "s0-8",
+   "sv": 0,
+   "soru": "My brother is good ---- playing chess.",
+   "sec": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "dogru": 2,
+   "cozum": "Bir şeyde iyi olmak “good at” ile söylenir."
+  },
+  {
+   "id": "s0-9",
+   "sv": 0,
+   "soru": "Would you like ---- a cup of tea?",
+   "sec": [
+    "to drink",
+    "drinking",
+    "drink",
+    "drank"
+   ],
+   "dogru": 0,
+   "cozum": "“Would you like” kalıbından sonra “to + fiil” gelir."
+  },
+  {
+   "id": "s0-10",
+   "sv": 0,
+   "soru": "“Borrow” ne demektir?",
+   "sec": [
+    "ödünç almak",
+    "ödünç vermek",
+    "geri vermek",
+    "satın almak"
+   ],
+   "dogru": 0,
+   "cozum": "Borrow ödünç almak, lend ödünç vermektir. İkisi sık karıştırılır."
+  },
+  {
+   "id": "s0-11",
+   "sv": 0,
+   "soru": "A: How was your weekend? B: ----",
+   "sec": [
+    "It was great, thanks.",
+    "Yes, I do.",
+    "At nine o'clock.",
+    "I'm going to the park."
+   ],
+   "dogru": 0,
+   "cozum": "Soru geçen hafta sonunun nasıl geçtiğini soruyor, cevap da geçmiş zamanda olmalı."
+  },
+  {
+   "id": "s0-12",
+   "sv": 0,
+   "soru": "They ---- to the museum yesterday.",
+   "sec": [
+    "not went",
+    "don't go",
+    "didn't go",
+    "didn't went"
+   ],
+   "dogru": 2,
+   "cozum": "“Didn't” geçmişi taşıdığı için fiil yalın kalır: didn't go."
+  },
+  {
+   "id": "s1-1",
+   "sv": 1,
+   "soru": "If it rains tomorrow, we ---- at home.",
+   "sec": [
+    "stayed",
+    "had stayed",
+    "will stay",
+    "would stay"
+   ],
+   "dogru": 2,
+   "cozum": "Gerçekleşebilir koşul: if + geniş zaman, ana cümlede “will”."
+  },
+  {
+   "id": "s1-2",
+   "sv": 1,
+   "soru": "This bridge ---- in 1973.",
+   "sec": [
+    "was built",
+    "built",
+    "is building",
+    "has built"
+   ],
+   "dogru": 0,
+   "cozum": "Köprü yapan değil yapılandır; geçmişte edilgen yapı gerekir: was built."
+  },
+  {
+   "id": "s1-3",
+   "sv": 1,
+   "soru": "He asked me where I ----.",
+   "sec": [
+    "did live there",
+    "do live",
+    "was I living",
+    "lived"
+   ],
+   "dogru": 3,
+   "cozum": "Dolaylı soruda düz cümle sırası kullanılır ve zaman bir geri alınır: where I lived."
+  },
+  {
+   "id": "s1-4",
+   "sv": 1,
+   "soru": "I'm looking forward to ---- you.",
+   "sec": [
+    "have seen",
+    "seeing",
+    "see",
+    "saw"
+   ],
+   "dogru": 1,
+   "cozum": "“Look forward to” kalıbındaki “to” edattır, ardından -ing gelir."
+  },
+  {
+   "id": "s1-5",
+   "sv": 1,
+   "soru": "She has ---- finished her homework, so she can come with us now.",
+   "sec": [
+    "yet",
+    "still",
+    "already",
+    "ever"
+   ],
+   "dogru": 2,
+   "cozum": "Beklenenden önce bitmiş bir iş için “already” kullanılır. “Yet” olumsuz ve soru cümlelerinin sonunda gelir."
+  },
+  {
+   "id": "s1-6",
+   "sv": 1,
+   "soru": "The man ---- lives next door is a doctor.",
+   "sec": [
+    "who",
+    "whose",
+    "whom",
+    "which"
+   ],
+   "dogru": 0,
+   "cozum": "Kişiyi niteleyen ve cümlenin öznesi olan zamir “who”dur."
+  },
+  {
+   "id": "s1-7",
+   "sv": 1,
+   "soru": "You'd better ---- a doctor about that cough.",
+   "sec": [
+    "to see",
+    "saw",
+    "see",
+    "seeing"
+   ],
+   "dogru": 2,
+   "cozum": "“Had better” ardından fiilin yalın hâlini alır."
+  },
+  {
+   "id": "s1-8",
+   "sv": 1,
+   "soru": "We ran ---- of petrol on the way to Ankara.",
+   "sec": [
+    "away",
+    "out",
+    "over",
+    "off"
+   ],
+   "dogru": 1,
+   "cozum": "“Run out of” bir şeyin bitmesi, tükenmesidir."
+  },
+  {
+   "id": "s1-9",
+   "sv": 1,
+   "soru": "I wish I ---- more time to read.",
+   "sec": [
+    "had",
+    "will have",
+    "having",
+    "have"
+   ],
+   "dogru": 0,
+   "cozum": "Şimdiki durumla ilgili dilekte “wish” ardından geçmiş zaman gelir."
+  },
+  {
+   "id": "s1-10",
+   "sv": 1,
+   "soru": "The film was so boring ---- we left early.",
+   "sec": [
+    "than",
+    "as",
+    "which",
+    "that"
+   ],
+   "dogru": 3,
+   "cozum": "“So + sıfat + that” sonuç bildirir: o kadar sıkıcıydı ki erken çıktık."
+  },
+  {
+   "id": "s1-11",
+   "sv": 1,
+   "soru": "“Postpone” sözcüğüne en yakın anlam hangisidir?",
+   "sec": [
+    "delay",
+    "finish",
+    "cancel",
+    "prepare"
+   ],
+   "dogru": 0,
+   "cozum": "Postpone ertelemek demektir, delay de geciktirmek. Cancel ise tümüyle iptal etmektir."
+  },
+  {
+   "id": "s1-12",
+   "sv": 1,
+   "soru": "He ---- smoke, but he gave up two years ago.",
+   "sec": [
+    "used to",
+    "gets used to",
+    "is used to",
+    "would rather"
+   ],
+   "dogru": 0,
+   "cozum": "Eskiden yapılıp bırakılan alışkanlık “used to + fiil” ile anlatılır."
+  },
+  {
+   "id": "s3-1",
+   "sv": 3,
+   "soru": "Hardly ---- the office when it started to pour with rain.",
+   "sec": [
+    "had we left",
+    "we left",
+    "we had left",
+    "did we left"
+   ],
+   "dogru": 0,
+   "cozum": "“Hardly” cümle başına gelince devrik yapı gerekir: had we left."
+  },
+  {
+   "id": "s3-2",
+   "sv": 3,
+   "soru": "Had I known about the delay, I ---- a later train.",
+   "sec": [
+    "took",
+    "would have taken",
+    "had taken",
+    "would take"
+   ],
+   "dogru": 1,
+   "cozum": "“If I had known” cümlesinin devrik hâlidir. Geçmişte gerçekleşmemiş sonuç “would have + V3” ile verilir."
+  },
+  {
+   "id": "s3-3",
+   "sv": 3,
+   "soru": "The committee insisted that the report ---- immediately.",
+   "sec": [
+    "be published",
+    "to publish",
+    "publishing",
+    "was publishing"
+   ],
+   "dogru": 0,
+   "cozum": "“Insist that” gibi istek bildiren yapılardan sonra fiil yalın kalır: be published."
+  },
+  {
+   "id": "s3-4",
+   "sv": 3,
+   "soru": "His explanation was so ---- that nobody could tell what he really meant.",
+   "sec": [
+    "explicit",
+    "concise",
+    "ambiguous",
+    "coherent"
+   ],
+   "dogru": 2,
+   "cozum": "Ne demek istediği anlaşılmadığına göre açıklama belirsizdir. Explicit (açık) ve coherent (tutarlı) tersini söyler."
+  },
+  {
+   "id": "s3-5",
+   "sv": 3,
+   "soru": "Not only ---- the deadline, but they also exceeded the budget.",
+   "sec": [
+    "they did miss",
+    "missed they",
+    "they missed",
+    "did they miss"
+   ],
+   "dogru": 3,
+   "cozum": "“Not only” başa gelince yardımcı fiil özneden önce gelir."
+  },
+  {
+   "id": "s3-6",
+   "sv": 3,
+   "soru": "The new policy is likely to ---- existing inequalities rather than reduce them.",
+   "sec": [
+    "alleviate",
+    "mitigate",
+    "eradicate",
+    "exacerbate"
+   ],
+   "dogru": 3,
+   "cozum": "“Rather than reduce” karşıtlık kurar: azaltmak yerine kötüleştirmek. Öbür üçü azaltma ya da yok etme bildirir."
+  },
+  {
+   "id": "s3-7",
+   "sv": 3,
+   "soru": "She is widely regarded ---- one of the finest translators of her generation.",
+   "sec": [
+    "for",
+    "with",
+    "as",
+    "like"
+   ],
+   "dogru": 2,
+   "cozum": "“Regard” fiili “as” ile kullanılır: be regarded as."
+  },
+  {
+   "id": "s3-8",
+   "sv": 3,
+   "soru": "---- the evidence presented, the jury took only an hour to reach a verdict.",
+   "sec": [
+    "Lest",
+    "Unless",
+    "Given",
+    "Whereas"
+   ],
+   "dogru": 2,
+   "cozum": "“Given + isim” göz önüne alındığında demektir. Öbürleri bağlaçtır ve ardından cümle ister."
+  },
+  {
+   "id": "s3-9",
+   "sv": 3,
+   "soru": "By next June, they ---- on the dictionary for ten years.",
+   "sec": [
+    "will have been working",
+    "will work",
+    "have been working",
+    "are working"
+   ],
+   "dogru": 0,
+   "cozum": "Gelecekte bir noktaya kadar sürmüş olacak eylem Future Perfect Continuous ile verilir."
+  },
+  {
+   "id": "s3-10",
+   "sv": 3,
+   "soru": "The manager turned a blind ---- to the staff arriving late.",
+   "sec": [
+    "face",
+    "eye",
+    "hand",
+    "ear"
+   ],
+   "dogru": 1,
+   "cozum": "“Turn a blind eye to” görmezden gelmek demektir. Kulakla kurulan kalıp “turn a deaf ear”dır."
+  },
+  {
+   "id": "s3-11",
+   "sv": 3,
+   "soru": "It's high time we ---- the problem seriously.",
+   "sec": [
+    "will take",
+    "taking",
+    "have taken",
+    "took"
+   ],
+   "dogru": 3,
+   "cozum": "“It's high time” ardından geçmiş zaman biçimi gelir ama anlam şimdiki zamandır."
+  },
+  {
+   "id": "s3-12",
+   "sv": 3,
+   "soru": "The findings should be interpreted with caution ---- the small sample size.",
+   "sec": [
+    "regardless of",
+    "instead of",
+    "despite",
+    "owing to"
+   ],
+   "dogru": 3,
+   "cozum": "Temkinin nedeni örneklemin küçüklüğü. Neden bildiren tek seçenek “owing to”dur."
+  },
+  {
+   "id": "s2-1",
+   "sv": 2,
+   "soru": "The new regulations are expected to ---- a significant decline in air pollution over the next decade.",
+   "sec": [
+    "take after",
+    "put off",
+    "bring about",
+    "run into",
+    "look up"
+   ],
+   "dogru": 2,
+   "cozum": "“Bring about” bir sonuca yol açmak, neden olmak demektir: düzenlemelerin hava kirliliğinde azalmaya yol açması bekleniyor. Take after: birine benzemek; put off: ertelemek; run into: rastlamak; look up: sözlükten ya da kaynaktan bakmak."
+  },
+  {
+   "id": "s2-2",
+   "sv": 2,
+   "soru": "By the time the rescue team reached the village, most of the residents ---- their homes.",
+   "sec": [
+    "had already left",
+    "have already left",
+    "will have left",
+    "were leaving to",
+    "leave"
+   ],
+   "dogru": 0,
+   "cozum": "“By the time + Simple Past” yapısında, geçmişte daha önce olmuş eylem Past Perfect ile verilir: ekip vardığında insanlar evlerinden çoktan ayrılmıştı (had left)."
+  },
+  {
+   "id": "s2-3",
+   "sv": 2,
+   "soru": "Although the medicine had been tested on thousands of volunteers, ----.",
+   "sec": [
+    "it was therefore considered completely safe",
+    "because the tests were carried out carefully",
+    "so doctors began to recommend it to everyone",
+    "some of its side effects were noticed only after it went on sale",
+    "as many people had taken part in the study"
+   ],
+   "dogru": 3,
+   "cozum": "“Although” zıtlık ister: binlerce kişide denenmesine rağmen bazı yan etkiler ancak satışa çıktıktan sonra fark edildi. “Therefore” ve “so” sonuç bildirir, zıtlık kurmaz; “because” ve “as” ile başlayanlar ise temel cümle değildir."
+  },
+  {
+   "id": "s2-4",
+   "sv": 2,
+   "soru": "Children who are read to regularly at an early age tend to develop a richer vocabulary than those who are not.",
+   "sec": [
+    "Erken yaşta düzenli kitap okuyan çocukların kelime hazinesi çok zengindir.",
+    "Küçük yaşta kendisine düzenli olarak kitap okunan çocuklar, okunmayanlara göre daha zengin bir kelime hazinesi geliştirme eğilimindedir.",
+    "Çocuklara küçük yaşta kitap okumak, kelime hazinelerini geliştirmenin tek yoludur.",
+    "Kelime hazinesi zengin olan çocuklar, küçük yaşta kitap okumaya daha yatkındır.",
+    "Düzenli kitap okunan çocuklar, erken yaşta konuşmaya diğerlerinden önce başlar."
+   ],
+   "dogru": 1,
+   "cozum": "“Are read to” edilgendir: çocuk okumuyor, ona okunuyor. “Tend to develop” geliştirme eğilimindedir, “than those who are not” ise okunmayanlara göre demektir. Üçünü birden veren tek seçenek ikincisidir."
+  },
+  {
+   "id": "s2-5",
+   "sv": 2,
+   "metin": "Many people believe that multitasking helps them get more done. However, studies suggest that the brain does not really perform two demanding tasks at once; instead, it switches rapidly between them. Each switch costs a little time and attention, and these small losses add up during the day. As a result, people who constantly move between tasks often make more mistakes and take longer to finish.",
+   "soru": "According to the passage, people who multitask ----.",
+   "sec": [
+    "usually finish their work earlier than others",
+    "train their brains to do two demanding tasks at once",
+    "lose time because the brain has to shift between tasks",
+    "make fewer mistakes when the tasks are demanding",
+    "need more sleep than those who focus on one task"
+   ],
+   "dogru": 2,
+   "cozum": "Parçaya göre beyin iki zor işi aynı anda yapmaz, aralarında hızla geçiş yapar ve “each switch costs a little time”. Yani zaman kaybı geçişlerden doğar. Birinci, ikinci ve dördüncü seçenek parçanın tersini söyler; uykudan hiç söz edilmez."
+  },
+  {
+   "id": "s2-6",
+   "sv": 2,
+   "metin": "Ela: I heard you have started volunteering at the animal shelter.\nMert: Yes, I go there every Saturday morning.\nEla: ----\nMert: Mostly cleaning and feeding, but last week I also helped with a vaccination.",
+   "soru": "Boş bırakılan yere hangisi gelmelidir?",
+   "sec": [
+    "How long does it take you to get there?",
+    "Why did you decide to leave your job?",
+    "Do you have any pets at home?",
+    "Who told you about the shelter?",
+    "What kind of work do you do there?"
+   ],
+   "dogru": 4,
+   "cozum": "Mert’in cevabı yaptığı işleri sıralıyor: temizlik, besleme, aşıya yardım. Bu cevap ancak “Orada ne tür işler yapıyorsun?” sorusuna verilir."
+  },
+  {
+   "id": "s2-7",
+   "sv": 2,
+   "soru": "It is unlikely that the museum will reopen before the end of the year.",
+   "sec": [
+    "The museum will probably remain closed until the end of the year.",
+    "The museum has to reopen by the end of the year.",
+    "The museum was closed at the end of last year.",
+    "It is certain that the museum will never reopen.",
+    "The museum may reopen earlier than expected this year."
+   ],
+   "dogru": 0,
+   "cozum": "“Unlikely” olası değil demektir: yıl sonundan önce açılması beklenmiyor, yani büyük olasılıkla kapalı kalacak. Dördüncü seçenek “kesin” ve “asla” diyerek anlamı değiştirir."
+  },
+  {
+   "id": "s2-8",
+   "sv": 2,
+   "metin": "(I) Bees play a vital role in food production. (II) As they collect nectar, they carry pollen from one flower to another. (III) Honey can be kept for years without spoiling. (IV) This process allows many plants to produce fruit and seeds. (V) Without bees, the harvest of many crops would fall sharply.",
+   "soru": "Hangi cümle parçanın anlam bütünlüğünü bozar?",
+   "sec": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+   ],
+   "dogru": 2,
+   "cozum": "Parça arıların tozlaşma yoluyla bitkilere katkısını anlatıyor. III. cümle balın uzun süre bozulmamasından söz ederek konudan ayrılıyor. IV. cümledeki “this process” ise II. cümledeki polen taşımaya bağlanıyor."
+  },
+  {
+   "id": "s2-9",
+   "sv": 2,
+   "metin": "Your friend has prepared hard for an exam but failed by a few points. She is upset and says she will never try again. You want to encourage her.",
+   "soru": "Bu durumda ne dersiniz?",
+   "sec": [
+    "I told you the exam would be too difficult for you.",
+    "You should have chosen an easier subject from the start.",
+    "I wonder who got the highest mark this time.",
+    "You were so close; with a bit more practice you can pass next time.",
+    "It does not matter, exams are never useful anyway."
+   ],
+   "dogru": 3,
+   "cozum": "Amaç cesaretlendirmek. “Çok yaklaştın, biraz daha çalışmayla bir dahaki sefere geçersin” hem emeğini görür hem yeniden denemeye teşvik eder. İlk iki seçenek suçlar, sonuncusu emeği değersizleştirir."
+  },
+  {
+   "id": "s2-10",
+   "sv": 2,
+   "metin": "Learning a musical instrument requires patience. Beginners often feel frustrated because progress seems slow at first. ---- For this reason, teachers advise students to practise for short periods every day instead of for several hours once a week.",
+   "soru": "Boşluğa hangisi gelmelidir?",
+   "sec": [
+    "Many instruments are quite expensive to repair.",
+    "However, the brain learns new movements best through frequent repetition.",
+    "Some famous musicians never took any lessons.",
+    "Listening to music can also reduce stress.",
+    "Concert halls are usually full at weekends."
+   ],
+   "dogru": 1,
+   "cozum": "Sonraki cümle “bu nedenle” deyip her gün kısa süre çalışmayı öneriyor. Bunun nedenini veren tek cümle, beynin hareketleri en iyi sık tekrarla öğrendiğini söyleyendir."
+  },
+  {
+   "id": "s2-11",
+   "sv": 2,
+   "metin": "Coffee is one of the most popular drinks in the world. It ---- in Ethiopia, and from there it spread to the Arabian Peninsula.",
+   "soru": "Boşluğa en uygun ifade hangisidir?",
+   "sec": [
+    "is first discovering",
+    "has first discovered",
+    "would first discover",
+    "first discovers",
+    "is believed to have been discovered"
+   ],
+   "dogru": 4,
+   "cozum": "Kahve keşfeden değil keşfedilendir, bu yüzden edilgen yapı gerekir. “Is believed to have been discovered” keşfedildiğine inanılıyor demektir ve geçmişteki olayı anlatır. Öbür seçeneklerin hepsi etkendir."
+  },
+  {
+   "id": "s2-12",
+   "sv": 2,
+   "soru": "---- the heavy traffic, we managed to arrive at the airport on time.",
+   "sec": [
+    "Because of",
+    "Despite",
+    "Although",
+    "In case of",
+    "Instead of"
+   ],
+   "dogru": 1,
+   "cozum": "Trafik yoğundu ama yetiştik: zıtlık var. “The heavy traffic” bir isim öbeği olduğu için “despite” gelir. “Although” da zıtlık bildirir ama ardından özne ve fiil ister."
+  },
+  {
+   "id": "s2-13",
+   "sv": 2,
+   "soru": "Fresh water is becoming increasingly ---- in some regions, so farmers are turning to crops that need less irrigation.",
+   "sec": [
+    "generous",
+    "harmless",
+    "abundant",
+    "scarce",
+    "flexible"
+   ],
+   "dogru": 3,
+   "cozum": "Çiftçiler az su isteyen ürünlere yöneliyorsa su azalıyordur: “scarce” kıt, az bulunan demektir. “Abundant” bol anlamındadır ve tam tersidir."
+  },
+  {
+   "id": "s2-14",
+   "sv": 2,
+   "soru": "Teknoloji hayatımızı kolaylaştırsa da insanlar arasındaki yüz yüze iletişimi azaltabilir.",
+   "sec": [
+    "Although technology makes our lives easier, it may reduce face-to-face communication between people.",
+    "Technology makes our lives easier by reducing face-to-face communication between people.",
+    "Since technology reduces face-to-face communication, it does not make our lives easier.",
+    "Technology has made our lives so easy that people no longer talk face to face.",
+    "If technology makes our lives easier, people will communicate more face to face."
+   ],
+   "dogru": 0,
+   "cozum": "“-sa da” zıtlığı “although” ile, “azaltabilir” olasılığı “may reduce” ile karşılanır. İkinci seçenek araç, üçüncü neden, dördüncü sonuç, beşinci koşul ilişkisi kurar."
+  }
+ ]
+}

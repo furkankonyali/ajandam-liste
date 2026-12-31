@@ -27,6 +27,14 @@
 - Tek doğru şık olmalı: yazdıktan sonra her soru doğru şıkka bakmadan baştan çözülür, ikinci bir şık da savunulabiliyorsa soru değiştirilir. Çözüm doğru şıkkın nedenini ve en güçlü çeldiricinin neden yanlış olduğunu 2-4 cümleyle anlatır. Doğru şıklar A-E arasında dağıtılır.
 - Kelime alanları: `k` (İngilizce), `a` (Türkçe anlam), `o` (kısa örnek cümle). Daha önce eklenen kelime yinelenmez.
 
+## ing.json (Furkan'ın İngilizce sayfası)
+- Dört düzey vardır: `sv` 0 = A2, 1 = B1, 2 = B2, 3 = C1. Her pazartesi kısa bir seviye testi yapılır, haftanın çalışması o düzeyden seçilir. Hangi düzeyde olduğu bu depoda bilinmez, bu yüzden dört düzeye de eklenir.
+- Her hafta eklenir: **test** 12 yeni soru (her düzeyden tam 3, `hafta` o pazartesi); her düzey için **15 kelime, 12 cümle, 12 soru**. Eski kelime, cümle ve sorular kalır; testlerin yalnız son 4 haftası kalır.
+- Alanlar: test `id` ("2027-01-04-t1"), `hafta`, `sv`, `soru`, `sec` (4 şık), `dogru` (0-3). soru: `id` ("2027-01-04-s1"), `sv`, gerekirse `metin`, `soru`, `sec`, `dogru`, `cozum` (Türkçe, 1-3 cümle). kelime: `sv`, `k`, `a` (Türkçe), `o` (örnek cümle). cumle: `id` ("2027-01-04-c1"), `sv`, `tr`, `en` (örnek çeviri).
+- Sorular özgün yazılır, tek doğru şık olur; yazdıktan sonra doğru şıkka bakmadan yeniden çözülür, ikinci bir şık da savunulabiliyorsa değiştirilir. Doğru şıklar dağıtılır. Test soruları düzeyi gerçekten ayırmalı: A2 sorusu temel, C1 sorusu ileri yapı ya da sözcük.
+- Çeviri cümleleri doğal Türkçe olur; eğitim, aile, kitap, günlük yaşam konuları ağırlıktadır.
+- Kelime, cümle ve soru yinelenmez.
+
 ## Yazım
 Türkçe, kısa, sade. Tırnak ve kesme işareti ’ biçiminde. Kaynaktan cümle kopyalanmaz, kendi cümlesiyle yazılır. Kaynakta görülmeyen bilgi (saat, ücret, yaş) yazılmaz. Bağlantılar https olmalı. Alan adları ve biçim `kesfet.json`'daki gibi kalır.
 

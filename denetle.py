@@ -84,8 +84,27 @@ for x in SO:
     if any(len(str(v)) > 1500 for v in x.values()): h.append(f"ydt: metin çok uzun: {x.get('id')}")
 if len(KE) > 600 or len({x.get('k') for x in KE}) != len(KE): h.append('ydt: yinelenen ya da çok fazla kelime')
 if any(not all(x.get(q) for q in ('k', 'a', 'o')) for x in KE): h.append('ydt: kelimede k, a, o dolu olmalı')
+# ing.json: Furkan'ın İngilizce sayfası (dört düzey: 0 A2, 1 B1, 2 B2, 3 C1)
+g = json.load(open('ing.json', encoding='utf-8'))
+if g.get('surum') != 1 or g.get('hafta') != d.get('hafta'): h.append('ing.json: surum 1, hafta kesfet.json ile aynı olmalı')
+gun(g.get('guncel'), 'ing guncel')
+yt = [x for x in g['test'] if x.get('hafta') == g.get('hafta')]
+if [sum(x.get('sv') == v for x in yt) for v in range(4)] != [3, 3, 3, 3]: h.append('ing: bu haftanın testinde her düzeyden tam 3 soru olmalı')
+for k, al, en in (('test', 'id', 48), ('kelime', 'k', 900), ('cumle', 'id', 700), ('soru', 'id', 700)):
+    l = g[k]
+    if len(l) > en: h.append(f'ing {k}: en çok {en} kayıt')
+    if len({x.get(al) for x in l}) != len(l): h.append(f'ing {k}: yinelenen {al}')
+    if any(x.get('sv') not in range(4) for x in l): h.append(f'ing {k}: sv 0-3 olmalı')
+    if any(len(str(v)) > 1500 for x in l for v in x.values()): h.append(f'ing {k}: metin çok uzun')
+if len({(x.get('metin'), x['soru']) for x in g['soru'] + g['test']}) != len(g['soru'] + g['test']): h.append('ing: aynı soru iki kez var')
+for x in g['soru'] + g['test']:
+    c = x.get('sec') or []
+    if not 4 <= len(c) <= 5 or len(set(c)) != len(c) or x.get('dogru') not in range(len(c)): h.append(f"ing: şıklar hatalı: {x.get('id')}")
+for x in g['soru']:
+    if not x.get('cozum'): h.append(f"ing: çözüm yok: {x.get('id')}")
+if any(not all(x.get(q) for q in ('k', 'a', 'o')) for x in g['kelime']) or any(not all(x.get(q) for q in ('id', 'tr', 'en')) for x in g['cumle']): h.append('ing: kelime ya da cümlede boş alan')
 if not h and '--kaydet' in sys.argv:
     ge[d['hafta']] = {'one': bir, 'muze': [x['ad'] for x in Y if x['k'] == 'muze'], 'kutup': [x['ad'] for x in Y if x['k'] == 'kutup'], 'kitap': [k['ad'] for k in K]}
     json.dump(ge, open('gecmis.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}; aile: film {len(a['film'])}, dizi {len(a['dizi'])}, atölye {len(a['atolye'])}, belediye {len(a.get('belediye', []))}; YDT: soru {len(SO)}, kelime {len(KE)}")
+print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}; aile: film {len(a['film'])}, dizi {len(a['dizi'])}, atölye {len(a['atolye'])}, belediye {len(a.get('belediye', []))}; YDT: soru {len(SO)}, kelime {len(KE)}; İngilizce: test {len(yt)}, kelime {len(g['kelime'])}, cümle {len(g['cumle'])}, soru {len(g['soru'])}")
 sys.exit(bool(h))
