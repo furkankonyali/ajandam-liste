@@ -19,6 +19,14 @@
   Alanlar: `bel` (yukarıdaki adlardan biri, aynen), `tarih`, varsa `saat` ("20:00"), `ad`, `yer` (salon), `not`, `url`. Her hafta süren programda `tarih` yazılmaz. `ad` yinelenmez.
   Bakılacak yerler: maximagazin/birgun gibi haberlerde "İBB ücretsiz konser" ve kultur.istanbul; uskudarkultursanat.com/etkinlikler; umraniye.bel.tr; hkckm.kadikoy.bel.tr/Etkinlik, ckm.kadikoy.bel.tr/Etkinlik, sureyyaoperasi.kadikoy.bel.tr/tr/programlar; atasehir.bel.tr/guncel/etkinlikler; fatih.bel.tr/tr/main/kultursanat; kultursanat.eyupsultan.bel.tr; cekmekoy.bel.tr/etkinlikler. Sayfası okunamayan ya da etkinliği bulunamayan belediye için kayıt uydurulmaz, boş geçilir.
 
+## ydt.json (Zeynep'in Sınav sayfası)
+- Her hafta **7 yeni soru** ve **20 yeni kelime** eklenir. Son 12 haftanın soruları kalır, daha eskisi çıkar; kelimeler birikir.
+- Soru alanları: `id` (hafta-sıra, "2027-01-04-1"), `hafta` (o pazartesi), `tur`, gerekiyorsa `metin`, `soru`, `sec` (5 şık), `dogru` (0-4), `cozum` (Türkçe).
+- `tur` şunlardan biri: Kelime Bilgisi, Dil Bilgisi, Cloze Test, Cümle Tamamlama, Çeviri, Paragraf, Diyalog Tamamlama, Yakın Anlamlı Cümle, Paragraf Tamamlama, Duruma Uygun İfade, Anlam Bütünlüğü. Haftada en az 5 ayrı tür, en az 1 paragraf.
+- Sorular **özgün** yazılır; çıkmış sorular ve yayınevi soruları kopyalanmaz. Düzey YDT (B2). Konular genel kültür, bilim, tarih, çevre, günlük yaşam; tartışmalı siyaset, şiddet ve cinsellik olmaz.
+- Tek doğru şık olmalı: yazdıktan sonra her soru doğru şıkka bakmadan baştan çözülür, ikinci bir şık da savunulabiliyorsa soru değiştirilir. Çözüm doğru şıkkın nedenini ve en güçlü çeldiricinin neden yanlış olduğunu 2-4 cümleyle anlatır. Doğru şıklar A-E arasında dağıtılır.
+- Kelime alanları: `k` (İngilizce), `a` (Türkçe anlam), `o` (kısa örnek cümle). Daha önce eklenen kelime yinelenmez.
+
 ## Yazım
 Türkçe, kısa, sade. Tırnak ve kesme işareti ’ biçiminde. Kaynaktan cümle kopyalanmaz, kendi cümlesiyle yazılır. Kaynakta görülmeyen bilgi (saat, ücret, yaş) yazılmaz. Bağlantılar https olmalı. Alan adları ve biçim `kesfet.json`'daki gibi kalır.
 

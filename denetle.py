@@ -64,8 +64,28 @@ for k in ('film', 'dizi', 'atolye', 'belediye'):
         if x.get('son') and b:
             t = gun(x['son'], x['ad'])
             if t and t < b: h.append(f"aile: süresi bitmiş: {x['ad']}")
+# ydt.json: Zeynep'in Sınav sayfası (YDT soruları ve kelimeler)
+KONU = ('Kelime Bilgisi', 'Dil Bilgisi', 'Cloze Test', 'Cümle Tamamlama', 'Çeviri', 'Paragraf', 'Diyalog Tamamlama', 'Yakın Anlamlı Cümle', 'Paragraf Tamamlama', 'Duruma Uygun İfade', 'Anlam Bütünlüğü')
+i = json.load(open('ydt.json', encoding='utf-8'))
+if i.get('surum') != 1 or i.get('hafta') != d.get('hafta'): h.append('ydt.json: surum 1, hafta kesfet.json ile aynı olmalı')
+gun(i.get('guncel'), 'ydt guncel')
+SO, KE = i.get('sorular', []), i.get('kelimeler', [])
+bu = [x for x in SO if x.get('hafta') == i.get('hafta')]
+if str(i.get('hafta')) >= '2027-01-04':
+    if len(bu) != 7: h.append(f'ydt: bu haftaya tam 7 soru gerekir, {len(bu)} var')
+    if len({x.get('tur') for x in bu}) < 5: h.append('ydt: bu haftanın sorularında en az 5 ayrı tür olmalı')
+    if len({x.get('dogru') for x in bu}) < 3: h.append('ydt: doğru şıklar dağıtılmalı')
+if len(SO) > 84: h.append('ydt: en çok 84 soru (son 12 hafta)')
+if len({x.get('id') for x in SO}) != len(SO) or len({(x.get('metin'), x.get('soru')) for x in SO}) != len(SO): h.append('ydt: yinelenen soru')
+for x in SO:
+    c = x.get('sec') or []
+    if not all(x.get(q) for q in ('id', 'hafta', 'soru', 'cozum')) or x.get('tur') not in KONU: h.append(f"ydt: alan eksik ya da tür hatalı: {x.get('id')}")
+    if len(c) != 5 or len(set(c)) != 5 or x.get('dogru') not in range(5): h.append(f"ydt: 5 ayrı şık ve dogru 0-4 olmalı: {x.get('id')}")
+    if any(len(str(v)) > 1500 for v in x.values()): h.append(f"ydt: metin çok uzun: {x.get('id')}")
+if len(KE) > 600 or len({x.get('k') for x in KE}) != len(KE): h.append('ydt: yinelenen ya da çok fazla kelime')
+if any(not all(x.get(q) for q in ('k', 'a', 'o')) for x in KE): h.append('ydt: kelimede k, a, o dolu olmalı')
 if not h and '--kaydet' in sys.argv:
     ge[d['hafta']] = {'one': bir, 'muze': [x['ad'] for x in Y if x['k'] == 'muze'], 'kutup': [x['ad'] for x in Y if x['k'] == 'kutup'], 'kitap': [k['ad'] for k in K]}
     json.dump(ge, open('gecmis.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}; aile: film {len(a['film'])}, dizi {len(a['dizi'])}, atölye {len(a['atolye'])}, belediye {len(a.get('belediye', []))}")
+print('\n'.join(h) if h else f"TAMAM: {d['hafta']}, film {n('film')}, müze {n('muze')}, sergi {n('sergi')}, kütüphane {n('kutup')}, kitap {len(K)}; aile: film {len(a['film'])}, dizi {len(a['dizi'])}, atölye {len(a['atolye'])}, belediye {len(a.get('belediye', []))}; YDT: soru {len(SO)}, kelime {len(KE)}")
 sys.exit(bool(h))
