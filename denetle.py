@@ -107,6 +107,30 @@ for x in g['soru'] + g['test']:
 for x in g['soru']:
     if not x.get('cozum'): h.append(f"ing: çözüm yok: {x.get('id')}")
 if any(not all(x.get(q) for q in ('k', 'a', 'o')) for x in g['kelime']) or any(not all(x.get(q) for q in ('id', 'tr', 'en')) for x in g['cumle']): h.append('ing: kelime ya da cümlede boş alan')
+# Kabul edilen karşılıklar: ilk listedeki 48 cümle ile 80 kelimeninki uygulamanın içinde, yenilerinki burada olmalı
+def sayac(p):
+    """(a|b) ve [a] kalıbının kaç cümleye açıldığı; ayraç hatasında 0"""
+    i = 0
+    def dizi(son):
+        nonlocal i
+        top, o = 0, 1
+        while i < len(p):
+            c = p[i]; i += 1
+            if c == son: return top + o
+            if c == '|': top += o; o = 1
+            elif c in '([': o *= dizi(')' if c == '(' else ']') + (c == '[')
+            elif c in ')]': raise ValueError
+        if son: raise ValueError
+        return top + o
+    try: return dizi('')
+    except ValueError: return 0
+metin = lambda l, n: isinstance(l, list) and 1 <= len(l) <= n and all(isinstance(t, str) and t.strip() for t in l)
+if sum('kb' not in x for x in g['cumle']) > 48: h.append('ing cumle: yeni cümlelerde kb (kabul edilen çeviriler) olmalı')
+if sum('es' not in x for x in g['kelime']) > 80: h.append('ing kelime: yeni kelimelerde es (kabul edilen karşılıklar) olmalı')
+for x in g['cumle']:
+    if 'kb' in x and (not metin(x['kb'], 8) or not all(map(sayac, x['kb'])) or sum(map(sayac, x['kb'])) > 1500): h.append(f"ing cumle: kb hatalı: {x.get('id')}")
+for x in g['kelime']:
+    if 'es' in x and not metin(x['es'], 10): h.append(f"ing kelime: es hatalı: {x.get('k')}")
 if not h and '--kaydet' in sys.argv:
     ge[d['hafta']] = {'one': bir, 'muze': [x['ad'] for x in Y if x['k'] == 'muze'], 'kutup': [x['ad'] for x in Y if x['k'] == 'kutup'], 'kitap': [k['ad'] for k in K]}
     json.dump(ge, open('gecmis.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

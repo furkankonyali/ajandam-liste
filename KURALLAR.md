@@ -36,6 +36,9 @@
 - Sorular özgün yazılır, tek doğru şık olur; yazdıktan sonra doğru şıkka bakmadan yeniden çözülür, ikinci bir şık da savunulabiliyorsa değiştirilir. Doğru şıklar dağıtılır. Test soruları düzeyi gerçekten ayırmalı: A2 sorusu temel, C1 sorusu ileri yapı ya da sözcük.
 - Çeviri cümleleri doğal Türkçe olur; eğitim, aile, kitap, günlük yaşam konuları ağırlıktadır.
 - Kelime, cümle ve soru yinelenmez.
+- Cevapları uygulama kendisi değerlendirir, bu yüzden **her yeni cümle ve kelimeye kabul edilen karşılıklar** yazılır:
+  - cumle `kb`: `en` dışında doğru sayılacak çeviriler, 1-8 kalıp. `(a|b)` seçenek, `[a]` isteğe bağlı parça demektir: `"(By the time|When) you (arrive|come) I will have (finished|completed) the report"`. Kısaltma açık yazılır (I will, do not), nokta ve virgül konmaz. Eş anlamlı kelimeler, yan cümlenin başa ve sona alınmış hâli, aynı anlamı veren başka yapılar eklenir. Dil bilgisi yanlış ya da anlamı, zamanı farklı olan çeviri eklenmez. Açılınca cümle başına en çok 1500 çeviri çıkmalı.
+  - kelime `es`: `a` dışında kabul edilecek Türkçe karşılıklar, 1-10 kısa madde: `["nasihat", "öneri"]`. Yalnız o kelimenin gerçek anlamları yazılır, yakın ama farklı anlamlar yazılmaz.
 
 ## Yazım
 Türkçe, kısa, sade. Tırnak ve kesme işareti ’ biçiminde. Kaynaktan cümle kopyalanmaz, kendi cümlesiyle yazılır. Kaynakta görülmeyen bilgi (saat, ücret, yaş) yazılmaz. Bağlantılar https olmalı. Alan adları ve biçim `kesfet.json`'daki gibi kalır.
